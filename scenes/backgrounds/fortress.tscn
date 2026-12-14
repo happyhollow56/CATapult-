@@ -1,0 +1,684 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cloud_drift.gd" id="Drift"]
+
+[ext_resource type="Texture2D" path="res://assets/environment/fortress_sky.svg" id="E1"]
+
+[node name="Landscape" type="Node2D"]
+z_index = -10
+
+[node name="Sky" type="Sprite2D" parent="."]
+texture = ExtResource("E1")
+centered = false
+
+[node name="Sun" type="Node2D" parent="."]
+position = Vector2(1120, 177)
+
+[node name="Outer" type="Polygon2D" parent="Sun"]
+polygon = PackedVector2Array(76, 0, 75.064, 11.889, 72.28, 23.485, 67.716, 34.503, 61.485, 44.672, 53.74, 53.74, 44.672, 61.485, 34.503, 67.716, 23.485, 72.28, 11.889, 75.064, 4.6537e-15, 76, -11.889, 75.064, -23.485, 72.28, -34.503, 67.716, -44.672, 61.485, -53.74, 53.74, -61.485, 44.672, -67.716, 34.503, -72.28, 23.485, -75.064, 11.889, -76, 9.3073e-15, -75.064, -11.889, -72.28, -23.485, -67.716, -34.503, -61.485, -44.672, -53.74, -53.74, -44.672, -61.485, -34.503, -67.716, -23.485, -72.28, -11.889, -75.064, -1.3961e-14, -76, 11.889, -75.064, 23.485, -72.28, 34.503, -67.716, 44.672, -61.485, 53.74, -53.74, 61.485, -44.672, 67.716, -34.503, 72.28, -23.485, 75.064, -11.889)
+color = Color(1.000000, 0.894118, 0.654902, 1)
+
+[node name="Inner" type="Polygon2D" parent="Sun"]
+polygon = PackedVector2Array(57, 0, 56.298, 8.9168, 54.21, 17.614, 50.787, 25.877, 46.114, 33.504, 40.305, 40.305, 33.504, 46.114, 25.877, 50.787, 17.614, 54.21, 8.9168, 56.298, 3.4902e-15, 57, -8.9168, 56.298, -17.614, 54.21, -25.877, 50.787, -33.504, 46.114, -40.305, 40.305, -46.114, 33.504, -50.787, 25.877, -54.21, 17.614, -56.298, 8.9168, -57, 6.9805e-15, -56.298, -8.9168, -54.21, -17.614, -50.787, -25.877, -46.114, -33.504, -40.305, -40.305, -33.504, -46.114, -25.877, -50.787, -17.614, -54.21, -8.9168, -56.298, -1.0471e-14, -57, 8.9168, -56.298, 17.614, -54.21, 25.877, -50.787, 33.504, -46.114, 40.305, -40.305, 46.114, -33.504, 50.787, -25.877, 54.21, -17.614, 56.298, -8.9168)
+color = Color(1.000000, 0.949020, 0.741176, 1)
+
+[node name="Clouds" type="Node2D" parent="."]
+script = ExtResource("Drift")
+
+[node name="Cloud1" type="Node2D" parent="Clouds"]
+position = Vector2(-5, 122)
+
+[node name="Left" type="Polygon2D" parent="Clouds/Cloud1"]
+polygon = PackedVector2Array(26, 0, 25.68, 4.0673, 24.727, 8.0344, 23.166, 11.804, 21.034, 15.282, 18.385, 18.385, 15.282, 21.034, 11.804, 23.166, 8.0344, 24.727, 4.0673, 25.68, 1.592e-15, 26, -4.0673, 25.68, -8.0344, 24.727, -11.804, 23.166, -15.282, 21.034, -18.385, 18.385, -21.034, 15.282, -23.166, 11.804, -24.727, 8.0344, -25.68, 4.0673, -26, 3.1841e-15, -25.68, -4.0673, -24.727, -8.0344, -23.166, -11.804, -21.034, -15.282, -18.385, -18.385, -15.282, -21.034, -11.804, -23.166, -8.0344, -24.727, -4.0673, -25.68, -4.7761e-15, -26, 4.0673, -25.68, 8.0344, -24.727, 11.804, -23.166, 15.282, -21.034, 18.385, -18.385, 21.034, -15.282, 23.166, -11.804, 24.727, -8.0344, 25.68, -4.0673)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Top" type="Polygon2D" parent="Clouds/Cloud1"]
+polygon = PackedVector2Array(67, -12, 66.557, -6.3684, 65.238, -0.87539, 63.076, 4.3437, 60.125, 9.1603, 56.456, 13.456, 52.16, 17.125, 47.344, 20.076, 42.125, 22.238, 36.632, 23.557, 31, 24, 25.368, 23.557, 19.875, 22.238, 14.656, 20.076, 9.8397, 17.125, 5.5442, 13.456, 1.8754, 9.1603, -1.0762, 4.3437, -3.238, -0.87539, -4.5568, -6.3684, -5, -12, -4.5568, -17.632, -3.238, -23.125, -1.0762, -28.344, 1.8754, -33.16, 5.5442, -37.456, 9.8397, -41.125, 14.656, -44.076, 19.875, -46.238, 25.368, -47.557, 31, -48, 36.632, -47.557, 42.125, -46.238, 47.344, -44.076, 52.16, -41.125, 56.456, -37.456, 60.125, -33.16, 63.076, -28.344, 65.238, -23.125, 66.557, -17.632)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Right" type="Polygon2D" parent="Clouds/Cloud1"]
+polygon = PackedVector2Array(95, 1, 94.692, 4.9109, 93.776, 8.7254, 92.275, 12.35, 90.225, 15.695, 87.678, 18.678, 84.695, 21.225, 81.35, 23.275, 77.725, 24.776, 73.911, 25.692, 70, 26, 66.089, 25.692, 62.275, 24.776, 58.65, 23.275, 55.305, 21.225, 52.322, 18.678, 49.775, 15.695, 47.725, 12.35, 46.224, 8.7254, 45.308, 4.9109, 45, 1, 45.308, -2.9109, 46.224, -6.7254, 47.725, -10.35, 49.775, -13.695, 52.322, -16.678, 55.305, -19.225, 58.65, -21.275, 62.275, -22.776, 66.089, -23.692, 70, -24, 73.911, -23.692, 77.725, -22.776, 81.35, -21.275, 84.695, -19.225, 87.678, -16.678, 90.225, -13.695, 92.275, -10.35, 93.776, -6.7254, 94.692, -2.9109)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Base" type="Polygon2D" parent="Clouds/Cloud1"]
+polygon = PackedVector2Array(0, 0, 70, 0, 70, 24, 0, 24)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Cloud2" type="Node2D" parent="Clouds"]
+position = Vector2(360, 192)
+
+[node name="Left" type="Polygon2D" parent="Clouds/Cloud2"]
+polygon = PackedVector2Array(26, 0, 25.68, 4.0673, 24.727, 8.0344, 23.166, 11.804, 21.034, 15.282, 18.385, 18.385, 15.282, 21.034, 11.804, 23.166, 8.0344, 24.727, 4.0673, 25.68, 1.592e-15, 26, -4.0673, 25.68, -8.0344, 24.727, -11.804, 23.166, -15.282, 21.034, -18.385, 18.385, -21.034, 15.282, -23.166, 11.804, -24.727, 8.0344, -25.68, 4.0673, -26, 3.1841e-15, -25.68, -4.0673, -24.727, -8.0344, -23.166, -11.804, -21.034, -15.282, -18.385, -18.385, -15.282, -21.034, -11.804, -23.166, -8.0344, -24.727, -4.0673, -25.68, -4.7761e-15, -26, 4.0673, -25.68, 8.0344, -24.727, 11.804, -23.166, 15.282, -21.034, 18.385, -18.385, 21.034, -15.282, 23.166, -11.804, 24.727, -8.0344, 25.68, -4.0673)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Top" type="Polygon2D" parent="Clouds/Cloud2"]
+polygon = PackedVector2Array(67, -12, 66.557, -6.3684, 65.238, -0.87539, 63.076, 4.3437, 60.125, 9.1603, 56.456, 13.456, 52.16, 17.125, 47.344, 20.076, 42.125, 22.238, 36.632, 23.557, 31, 24, 25.368, 23.557, 19.875, 22.238, 14.656, 20.076, 9.8397, 17.125, 5.5442, 13.456, 1.8754, 9.1603, -1.0762, 4.3437, -3.238, -0.87539, -4.5568, -6.3684, -5, -12, -4.5568, -17.632, -3.238, -23.125, -1.0762, -28.344, 1.8754, -33.16, 5.5442, -37.456, 9.8397, -41.125, 14.656, -44.076, 19.875, -46.238, 25.368, -47.557, 31, -48, 36.632, -47.557, 42.125, -46.238, 47.344, -44.076, 52.16, -41.125, 56.456, -37.456, 60.125, -33.16, 63.076, -28.344, 65.238, -23.125, 66.557, -17.632)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Right" type="Polygon2D" parent="Clouds/Cloud2"]
+polygon = PackedVector2Array(95, 1, 94.692, 4.9109, 93.776, 8.7254, 92.275, 12.35, 90.225, 15.695, 87.678, 18.678, 84.695, 21.225, 81.35, 23.275, 77.725, 24.776, 73.911, 25.692, 70, 26, 66.089, 25.692, 62.275, 24.776, 58.65, 23.275, 55.305, 21.225, 52.322, 18.678, 49.775, 15.695, 47.725, 12.35, 46.224, 8.7254, 45.308, 4.9109, 45, 1, 45.308, -2.9109, 46.224, -6.7254, 47.725, -10.35, 49.775, -13.695, 52.322, -16.678, 55.305, -19.225, 58.65, -21.275, 62.275, -22.776, 66.089, -23.692, 70, -24, 73.911, -23.692, 77.725, -22.776, 81.35, -21.275, 84.695, -19.225, 87.678, -16.678, 90.225, -13.695, 92.275, -10.35, 93.776, -6.7254, 94.692, -2.9109)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Base" type="Polygon2D" parent="Clouds/Cloud2"]
+polygon = PackedVector2Array(0, 0, 70, 0, 70, 24, 0, 24)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Cloud3" type="Node2D" parent="Clouds"]
+position = Vector2(725, 122)
+
+[node name="Left" type="Polygon2D" parent="Clouds/Cloud3"]
+polygon = PackedVector2Array(26, 0, 25.68, 4.0673, 24.727, 8.0344, 23.166, 11.804, 21.034, 15.282, 18.385, 18.385, 15.282, 21.034, 11.804, 23.166, 8.0344, 24.727, 4.0673, 25.68, 1.592e-15, 26, -4.0673, 25.68, -8.0344, 24.727, -11.804, 23.166, -15.282, 21.034, -18.385, 18.385, -21.034, 15.282, -23.166, 11.804, -24.727, 8.0344, -25.68, 4.0673, -26, 3.1841e-15, -25.68, -4.0673, -24.727, -8.0344, -23.166, -11.804, -21.034, -15.282, -18.385, -18.385, -15.282, -21.034, -11.804, -23.166, -8.0344, -24.727, -4.0673, -25.68, -4.7761e-15, -26, 4.0673, -25.68, 8.0344, -24.727, 11.804, -23.166, 15.282, -21.034, 18.385, -18.385, 21.034, -15.282, 23.166, -11.804, 24.727, -8.0344, 25.68, -4.0673)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Top" type="Polygon2D" parent="Clouds/Cloud3"]
+polygon = PackedVector2Array(67, -12, 66.557, -6.3684, 65.238, -0.87539, 63.076, 4.3437, 60.125, 9.1603, 56.456, 13.456, 52.16, 17.125, 47.344, 20.076, 42.125, 22.238, 36.632, 23.557, 31, 24, 25.368, 23.557, 19.875, 22.238, 14.656, 20.076, 9.8397, 17.125, 5.5442, 13.456, 1.8754, 9.1603, -1.0762, 4.3437, -3.238, -0.87539, -4.5568, -6.3684, -5, -12, -4.5568, -17.632, -3.238, -23.125, -1.0762, -28.344, 1.8754, -33.16, 5.5442, -37.456, 9.8397, -41.125, 14.656, -44.076, 19.875, -46.238, 25.368, -47.557, 31, -48, 36.632, -47.557, 42.125, -46.238, 47.344, -44.076, 52.16, -41.125, 56.456, -37.456, 60.125, -33.16, 63.076, -28.344, 65.238, -23.125, 66.557, -17.632)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Right" type="Polygon2D" parent="Clouds/Cloud3"]
+polygon = PackedVector2Array(95, 1, 94.692, 4.9109, 93.776, 8.7254, 92.275, 12.35, 90.225, 15.695, 87.678, 18.678, 84.695, 21.225, 81.35, 23.275, 77.725, 24.776, 73.911, 25.692, 70, 26, 66.089, 25.692, 62.275, 24.776, 58.65, 23.275, 55.305, 21.225, 52.322, 18.678, 49.775, 15.695, 47.725, 12.35, 46.224, 8.7254, 45.308, 4.9109, 45, 1, 45.308, -2.9109, 46.224, -6.7254, 47.725, -10.35, 49.775, -13.695, 52.322, -16.678, 55.305, -19.225, 58.65, -21.275, 62.275, -22.776, 66.089, -23.692, 70, -24, 73.911, -23.692, 77.725, -22.776, 81.35, -21.275, 84.695, -19.225, 87.678, -16.678, 90.225, -13.695, 92.275, -10.35, 93.776, -6.7254, 94.692, -2.9109)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Base" type="Polygon2D" parent="Clouds/Cloud3"]
+polygon = PackedVector2Array(0, 0, 70, 0, 70, 24, 0, 24)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Cloud4" type="Node2D" parent="Clouds"]
+position = Vector2(1090, 192)
+
+[node name="Left" type="Polygon2D" parent="Clouds/Cloud4"]
+polygon = PackedVector2Array(26, 0, 25.68, 4.0673, 24.727, 8.0344, 23.166, 11.804, 21.034, 15.282, 18.385, 18.385, 15.282, 21.034, 11.804, 23.166, 8.0344, 24.727, 4.0673, 25.68, 1.592e-15, 26, -4.0673, 25.68, -8.0344, 24.727, -11.804, 23.166, -15.282, 21.034, -18.385, 18.385, -21.034, 15.282, -23.166, 11.804, -24.727, 8.0344, -25.68, 4.0673, -26, 3.1841e-15, -25.68, -4.0673, -24.727, -8.0344, -23.166, -11.804, -21.034, -15.282, -18.385, -18.385, -15.282, -21.034, -11.804, -23.166, -8.0344, -24.727, -4.0673, -25.68, -4.7761e-15, -26, 4.0673, -25.68, 8.0344, -24.727, 11.804, -23.166, 15.282, -21.034, 18.385, -18.385, 21.034, -15.282, 23.166, -11.804, 24.727, -8.0344, 25.68, -4.0673)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Top" type="Polygon2D" parent="Clouds/Cloud4"]
+polygon = PackedVector2Array(67, -12, 66.557, -6.3684, 65.238, -0.87539, 63.076, 4.3437, 60.125, 9.1603, 56.456, 13.456, 52.16, 17.125, 47.344, 20.076, 42.125, 22.238, 36.632, 23.557, 31, 24, 25.368, 23.557, 19.875, 22.238, 14.656, 20.076, 9.8397, 17.125, 5.5442, 13.456, 1.8754, 9.1603, -1.0762, 4.3437, -3.238, -0.87539, -4.5568, -6.3684, -5, -12, -4.5568, -17.632, -3.238, -23.125, -1.0762, -28.344, 1.8754, -33.16, 5.5442, -37.456, 9.8397, -41.125, 14.656, -44.076, 19.875, -46.238, 25.368, -47.557, 31, -48, 36.632, -47.557, 42.125, -46.238, 47.344, -44.076, 52.16, -41.125, 56.456, -37.456, 60.125, -33.16, 63.076, -28.344, 65.238, -23.125, 66.557, -17.632)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Right" type="Polygon2D" parent="Clouds/Cloud4"]
+polygon = PackedVector2Array(95, 1, 94.692, 4.9109, 93.776, 8.7254, 92.275, 12.35, 90.225, 15.695, 87.678, 18.678, 84.695, 21.225, 81.35, 23.275, 77.725, 24.776, 73.911, 25.692, 70, 26, 66.089, 25.692, 62.275, 24.776, 58.65, 23.275, 55.305, 21.225, 52.322, 18.678, 49.775, 15.695, 47.725, 12.35, 46.224, 8.7254, 45.308, 4.9109, 45, 1, 45.308, -2.9109, 46.224, -6.7254, 47.725, -10.35, 49.775, -13.695, 52.322, -16.678, 55.305, -19.225, 58.65, -21.275, 62.275, -22.776, 66.089, -23.692, 70, -24, 73.911, -23.692, 77.725, -22.776, 81.35, -21.275, 84.695, -19.225, 87.678, -16.678, 90.225, -13.695, 92.275, -10.35, 93.776, -6.7254, 94.692, -2.9109)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Base" type="Polygon2D" parent="Clouds/Cloud4"]
+polygon = PackedVector2Array(0, 0, 70, 0, 70, 24, 0, 24)
+color = Color(1.000000, 0.992157, 0.909804, 0.76)
+
+[node name="Hills" type="Node2D" parent="."]
+
+[node name="FarMountains" type="Polygon2D" parent="Hills"]
+polygon = PackedVector2Array(0, 450, 160, 255, 280, 390, 450, 205, 620, 410, 820, 280, 1020, 420, 1280, 260, 1280, 610, 0, 610)
+color = Color(0.537255, 0.584314, 0.670588, 1)
+
+[node name="NearMountains" type="Polygon2D" parent="Hills"]
+polygon = PackedVector2Array(0, 500, 205, 365, 370, 480, 530, 345, 770, 465, 970, 335, 1280, 465, 1280, 610, 0, 610)
+color = Color(0.458824, 0.541176, 0.588235, 1)
+
+[node name="Trees" type="Node2D" parent="."]
+
+[node name="Tree1" type="Node2D" parent="Trees"]
+position = Vector2(40, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree1"]
+polygon = PackedVector2Array(-38, 0, 0, -127, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree2" type="Node2D" parent="Trees"]
+position = Vector2(225, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree2"]
+polygon = PackedVector2Array(-38, 0, 0, -112, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree3" type="Node2D" parent="Trees"]
+position = Vector2(410, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree3"]
+polygon = PackedVector2Array(-38, 0, 0, -97, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree4" type="Node2D" parent="Trees"]
+position = Vector2(595, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree4"]
+polygon = PackedVector2Array(-38, 0, 0, -127, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree5" type="Node2D" parent="Trees"]
+position = Vector2(780, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree5"]
+polygon = PackedVector2Array(-38, 0, 0, -112, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree6" type="Node2D" parent="Trees"]
+position = Vector2(965, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree6"]
+polygon = PackedVector2Array(-38, 0, 0, -97, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree7" type="Node2D" parent="Trees"]
+position = Vector2(1150, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree7"]
+polygon = PackedVector2Array(-38, 0, 0, -127, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="Tree8" type="Node2D" parent="Trees"]
+position = Vector2(1335, 510)
+
+[node name="Pine" type="Polygon2D" parent="Trees/Tree8"]
+polygon = PackedVector2Array(-38, 0, 0, -112, 38, 0)
+color = Color(0.321569, 0.470588, 0.501961, 1)
+
+[node name="GroundArt" type="Node2D" parent="."]
+
+[node name="Grass" type="Polygon2D" parent="GroundArt"]
+polygon = PackedVector2Array(0, 550, 1280, 550, 1280, 610, 0, 610)
+color = Color(0.572549, 0.635294, 0.541176, 1)
+
+[node name="Soil" type="Polygon2D" parent="GroundArt"]
+polygon = PackedVector2Array(0, 610, 1280, 610, 1280, 720, 0, 720)
+color = Color(0.419608, 0.431373, 0.407843, 1)
+
+[node name="Edge" type="Polygon2D" parent="GroundArt"]
+polygon = PackedVector2Array(0, 610, 1280, 610, 1280, 618, 0, 618)
+color = Color(0.262745, 0.356863, 0.321569, 1)
+
+[node name="Trim" type="Polygon2D" parent="GroundArt"]
+polygon = PackedVector2Array(0, 618, 1280, 618, 1280, 624, 0, 624)
+color = Color(0.603922, 0.662745, 0.458824, 1)
+
+[node name="SoilMark0" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(18, 688, 32, 690)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark0" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(18, 581, 22, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark1" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(60, 642, 74, 644)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark1" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(60, 563, 64, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark2" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(102, 664, 116, 666)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark2" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(102, 581, 106, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark3" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(144, 686, 158, 688)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark3" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(144, 563, 148, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark4" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(186, 640, 200, 642)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark4" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(186, 581, 190, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark5" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(228, 662, 242, 664)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark5" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(228, 563, 232, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark6" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(270, 684, 284, 686)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark6" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(270, 581, 274, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark7" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(312, 638, 326, 640)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark7" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(312, 563, 316, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark8" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(354, 660, 368, 662)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark8" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(354, 581, 358, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark9" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(396, 682, 410, 684)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark9" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(396, 563, 400, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark10" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(438, 636, 452, 638)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark10" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(438, 581, 442, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark11" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(480, 658, 494, 660)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark11" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(480, 563, 484, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark12" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(522, 680, 536, 682)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark12" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(522, 581, 526, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark13" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(564, 634, 578, 636)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark13" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(564, 563, 568, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark14" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(606, 656, 620, 658)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark14" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(606, 581, 610, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark15" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(648, 678, 662, 680)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark15" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(648, 563, 652, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark16" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(690, 632, 704, 634)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark16" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(690, 581, 694, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark17" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(732, 654, 746, 656)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark17" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(732, 563, 736, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark18" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(774, 676, 788, 678)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark18" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(774, 581, 778, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark19" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(816, 630, 830, 632)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark19" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(816, 563, 820, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark20" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(858, 652, 872, 654)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark20" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(858, 581, 862, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark21" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(900, 674, 914, 676)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark21" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(900, 563, 904, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark22" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(942, 696, 956, 698)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark22" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(942, 581, 946, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark23" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(984, 650, 998, 652)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark23" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(984, 563, 988, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark24" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1026, 672, 1040, 674)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark24" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1026, 581, 1030, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark25" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1068, 694, 1082, 696)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark25" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1068, 563, 1072, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark26" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1110, 648, 1124, 650)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark26" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1110, 581, 1114, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark27" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1152, 670, 1166, 672)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark27" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1152, 563, 1156, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark28" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1194, 692, 1208, 694)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark28" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1194, 581, 1198, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark29" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1236, 646, 1250, 648)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark29" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1236, 563, 1240, 555)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="SoilMark30" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1278, 668, 1292, 670)
+width = 3
+default_color = Color(0.505882, 0.545098, 0.439216, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrassMark30" type="Line2D" parent="GroundArt"]
+points = PackedVector2Array(1278, 581, 1282, 573)
+width = 2
+default_color = Color(0.490196, 0.588235, 0.486275, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2

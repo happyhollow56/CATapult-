@@ -1,0 +1,385 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://scripts/preview_entry.gd" id="Preview"]
+
+[ext_resource type="PackedScene" path="res://scenes/backgrounds/meadow.tscn" id="E1"]
+
+[ext_resource type="SpriteFrames" path="res://assets/animations/orange.tres" id="E2"]
+
+[ext_resource type="SpriteFrames" path="res://assets/animations/grey.tres" id="E3"]
+
+[sub_resource type="StyleBoxFlat" id="S1"]
+bg_color = Color(0.129412, 0.219608, 0.270588, 1)
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_left = 18
+corner_radius_bottom_right = 18
+
+[sub_resource type="StyleBoxFlat" id="S2"]
+bg_color = Color(0.901961, 0.776471, 0.549020, 1)
+border_color = Color(0.294118, 0.396078, 0.439216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_left = 16
+corner_radius_bottom_right = 16
+
+[sub_resource type="StyleBoxFlat" id="S3"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S4"]
+bg_color = Color(0.313725, 0.400000, 0.458824, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S5"]
+bg_color = Color(0.172549, 0.250980, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S6"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S7"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S8"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S9"]
+bg_color = Color(1.000000, 0.854902, 0.584314, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S10"]
+bg_color = Color(0.835294, 0.658824, 0.364706, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S11"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S12"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[node name="TitleScreen" type="Node2D"]
+script = ExtResource("Preview")
+preview_screen = "title"
+
+[node name="Background" parent="." instance=ExtResource("E1")]
+
+[node name="TitlePanel" type="Panel" parent="."]
+offset_left = 54
+offset_top = 79
+offset_right = 626
+offset_bottom = 642
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S1")
+
+[node name="Kicker" type="Label" parent="."]
+offset_left = 105
+offset_top = 113
+offset_right = 605
+offset_bottom = 149
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.384314, 0.776471, 0.643137, 1)
+theme_override_font_sizes/font_size = 20
+text = "KITTYHQ  /  FIELD OPERATIONS"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="GameTitle" type="Label" parent="."]
+offset_left = 100
+offset_top = 148
+offset_right = 610
+offset_bottom = 261
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.972549, 0.776471, 0.427451, 1)
+theme_override_font_sizes/font_size = 84
+text = "CATapult!"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Tagline" type="Label" parent="."]
+offset_left = 108
+offset_top = 255
+offset_right = 608
+offset_bottom = 297
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 26
+text = "A physics puzzle adventure"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="."]
+offset_left = 108
+offset_top = 307
+offset_right = 608
+offset_bottom = 377
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 23
+text = "Two brave cats. One last village.\nAn entire milk supply to rescue."
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Poster" type="Node2D" parent="."]
+
+[node name="Frame" type="Panel" parent="Poster"]
+offset_left = 675
+offset_top = 111
+offset_right = 1223
+offset_bottom = 578
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S2")
+
+[node name="Sky" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(690, 126, 1208, 126, 1208, 563, 690, 563)
+color = Color(0.682353, 0.843137, 0.811765, 1)
+
+[node name="Sun" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(1146, 216, 1145.2, 226.01, 1142.9, 235.78, 1139, 245.06, 1133.8, 253.62, 1127.3, 261.25, 1119.6, 267.78, 1111.1, 273.02, 1101.8, 276.87, 1092, 279.21, 1082, 280, 1072, 279.21, 1062.2, 276.87, 1052.9, 273.02, 1044.4, 267.78, 1036.7, 261.25, 1030.2, 253.62, 1025, 245.06, 1021.1, 235.78, 1018.8, 226.01, 1018, 216, 1018.8, 205.99, 1021.1, 196.22, 1025, 186.94, 1030.2, 178.38, 1036.7, 170.75, 1044.4, 164.22, 1052.9, 158.98, 1062.2, 155.13, 1072, 152.79, 1082, 152, 1092, 152.79, 1101.8, 155.13, 1111.1, 158.98, 1119.6, 164.22, 1127.3, 170.75, 1133.8, 178.38, 1139, 186.94, 1142.9, 196.22, 1145.2, 205.99)
+color = Color(1.000000, 0.941176, 0.729412, 1)
+
+[node name="Hills" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(690, 449, 811, 315, 926, 429, 1090, 294, 1208, 427, 1208, 563, 690, 563)
+color = Color(0.474510, 0.647059, 0.545098, 1)
+
+[node name="Ground" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(690, 505, 1208, 505, 1208, 563, 690, 563)
+color = Color(0.396078, 0.482353, 0.337255, 1)
+
+[node name="FlyingCat" type="AnimatedSprite2D" parent="Poster"]
+position = Vector2(943, 342)
+texture_filter = 1
+scale = Vector2(1.2626, 1.2626)
+sprite_frames = ExtResource("E2")
+animation = "fly"
+autoplay = "fly"
+flip_h = false
+
+[node name="GreyCat" type="AnimatedSprite2D" parent="Poster"]
+position = Vector2(1104, 480)
+texture_filter = 1
+scale = Vector2(0.70681, 0.70681)
+sprite_frames = ExtResource("E3")
+animation = "idle"
+autoplay = "idle"
+flip_h = false
+
+[node name="Trail0" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(746, 416, 745.94, 416.78, 745.76, 417.55, 745.46, 418.27, 745.05, 418.94, 744.54, 419.54, 743.94, 420.05, 743.27, 420.46, 742.55, 420.76, 741.78, 420.94, 741, 421, 740.22, 420.94, 739.45, 420.76, 738.73, 420.46, 738.06, 420.05, 737.46, 419.54, 736.95, 418.94, 736.54, 418.27, 736.24, 417.55, 736.06, 416.78, 736, 416, 736.06, 415.22, 736.24, 414.45, 736.54, 413.73, 736.95, 413.06, 737.46, 412.46, 738.06, 411.95, 738.73, 411.54, 739.45, 411.24, 740.22, 411.06, 741, 411, 741.78, 411.06, 742.55, 411.24, 743.27, 411.54, 743.94, 411.95, 744.54, 412.46, 745.05, 413.06, 745.46, 413.73, 745.76, 414.45, 745.94, 415.22)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Trail1" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(768.45, 398, 768.4, 398.7, 768.23, 399.38, 767.96, 400.02, 767.6, 400.62, 767.15, 401.15, 766.62, 401.6, 766.02, 401.96, 765.38, 402.23, 764.7, 402.4, 764, 402.45, 763.3, 402.4, 762.62, 402.23, 761.98, 401.96, 761.38, 401.6, 760.85, 401.15, 760.4, 400.62, 760.04, 400.02, 759.77, 399.38, 759.6, 398.7, 759.55, 398, 759.6, 397.3, 759.77, 396.62, 760.04, 395.98, 760.4, 395.38, 760.85, 394.85, 761.38, 394.4, 761.98, 394.04, 762.62, 393.77, 763.3, 393.6, 764, 393.55, 764.7, 393.6, 765.38, 393.77, 766.02, 394.04, 766.62, 394.4, 767.15, 394.85, 767.6, 395.38, 767.96, 395.98, 768.23, 396.62, 768.4, 397.3)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Trail2" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(790.9, 380, 790.85, 380.61, 790.71, 381.21, 790.47, 381.77, 790.16, 382.29, 789.76, 382.76, 789.29, 383.16, 788.77, 383.47, 788.21, 383.71, 787.61, 383.85, 787, 383.9, 786.39, 383.85, 785.79, 383.71, 785.23, 383.47, 784.71, 383.16, 784.24, 382.76, 783.84, 382.29, 783.53, 381.77, 783.29, 381.21, 783.15, 380.61, 783.1, 380, 783.15, 379.39, 783.29, 378.79, 783.53, 378.23, 783.84, 377.71, 784.24, 377.24, 784.71, 376.84, 785.23, 376.53, 785.79, 376.29, 786.39, 376.15, 787, 376.1, 787.61, 376.15, 788.21, 376.29, 788.77, 376.53, 789.29, 376.84, 789.76, 377.24, 790.16, 377.71, 790.47, 378.23, 790.71, 378.79, 790.85, 379.39)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Trail3" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(813.35, 362, 813.31, 362.52, 813.19, 363.04, 812.98, 363.52, 812.71, 363.97, 812.37, 364.37, 811.97, 364.71, 811.52, 364.98, 811.04, 365.19, 810.52, 365.31, 810, 365.35, 809.48, 365.31, 808.96, 365.19, 808.48, 364.98, 808.03, 364.71, 807.63, 364.37, 807.29, 363.97, 807.02, 363.52, 806.81, 363.04, 806.69, 362.52, 806.65, 362, 806.69, 361.48, 806.81, 360.96, 807.02, 360.48, 807.29, 360.03, 807.63, 359.63, 808.03, 359.29, 808.48, 359.02, 808.96, 358.81, 809.48, 358.69, 810, 358.65, 810.52, 358.69, 811.04, 358.81, 811.52, 359.02, 811.97, 359.29, 812.37, 359.63, 812.71, 360.03, 812.98, 360.48, 813.19, 360.96, 813.31, 361.48)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Trail4" type="Polygon2D" parent="Poster"]
+polygon = PackedVector2Array(835.8, 344, 835.77, 344.44, 835.66, 344.87, 835.49, 345.27, 835.27, 345.65, 834.98, 345.98, 834.65, 346.27, 834.27, 346.49, 833.87, 346.66, 833.44, 346.77, 833, 346.8, 832.56, 346.77, 832.13, 346.66, 831.73, 346.49, 831.35, 346.27, 831.02, 345.98, 830.73, 345.65, 830.51, 345.27, 830.34, 344.87, 830.23, 344.44, 830.2, 344, 830.23, 343.56, 830.34, 343.13, 830.51, 342.73, 830.73, 342.35, 831.02, 342.02, 831.35, 341.73, 831.73, 341.51, 832.13, 341.34, 832.56, 341.23, 833, 341.2, 833.44, 341.23, 833.87, 341.34, 834.27, 341.51, 834.65, 341.73, 834.98, 342.02, 835.27, 342.35, 835.49, 342.73, 835.66, 343.13, 835.77, 343.56)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="PosterCaption" type="Label" parent="Poster"]
+offset_left = 711
+offset_top = 515
+offset_right = 1191
+offset_bottom = 559
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 20
+text = "RESCUE  /  REBUILD  /  REPEAT"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Footer" type="Label" parent="."]
+offset_left = 70
+offset_top = 661
+offset_right = 820
+offset_bottom = 703
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 17
+text = "PC  •  MOUSE + KEYBOARD  •  2 LEVELS"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Buttons" type="Node2D" parent="."]
+z_index = 7
+
+[node name="Continue" type="Button" parent="Buttons"]
+offset_left = 105
+offset_top = 405
+offset_right = 380
+offset_bottom = 461
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S8")
+theme_override_styles/hover = SubResource("S9")
+theme_override_styles/pressed = SubResource("S10")
+theme_override_styles/disabled = SubResource("S11")
+theme_override_styles/focus = SubResource("S12")
+text = "Continue"
+disabled = true
+
+[node name="NewGame" type="Button" parent="Buttons"]
+offset_left = 105
+offset_top = 474
+offset_right = 380
+offset_bottom = 530
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S8")
+theme_override_styles/hover = SubResource("S9")
+theme_override_styles/pressed = SubResource("S10")
+theme_override_styles/disabled = SubResource("S11")
+theme_override_styles/focus = SubResource("S12")
+text = "New game"
+disabled = false
+
+[node name="Quit" type="Button" parent="Buttons"]
+offset_left = 105
+offset_top = 543
+offset_right = 380
+offset_bottom = 589
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S3")
+theme_override_styles/hover = SubResource("S4")
+theme_override_styles/pressed = SubResource("S5")
+theme_override_styles/disabled = SubResource("S6")
+theme_override_styles/focus = SubResource("S7")
+text = "Quit"
+disabled = false
+
+[node name="Sound" type="Button" parent="."]
+offset_left = 1100
+offset_top = 20
+offset_right = 1255
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S3")
+theme_override_styles/hover = SubResource("S4")
+theme_override_styles/pressed = SubResource("S5")
+theme_override_styles/disabled = SubResource("S6")
+theme_override_styles/focus = SubResource("S7")
+text = "Sound: ON"
+disabled = false
+z_index = 9
+
+[editable path="Background"]

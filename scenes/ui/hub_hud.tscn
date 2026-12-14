@@ -1,0 +1,399 @@
+[gd_scene load_steps=13 format=3]
+
+[sub_resource type="StyleBoxFlat" id="S1"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S2"]
+bg_color = Color(0.313725, 0.400000, 0.458824, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S3"]
+bg_color = Color(0.172549, 0.250980, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S4"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S5"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S6"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S7"]
+bg_color = Color(1.000000, 0.854902, 0.584314, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S8"]
+bg_color = Color(0.835294, 0.658824, 0.364706, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S9"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S10"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S11"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 1)
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+
+[sub_resource type="StyleBoxFlat" id="S12"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+
+[node name="HUD" type="Node2D"]
+z_index = 7
+
+[node name="TopBar" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, 0, 1280, 0, 1280, 78, 0, 78)
+color = Color(0.133333, 0.203922, 0.258824, 1)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 28
+offset_top = 7
+offset_right = 218
+offset_bottom = 39
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.972549, 0.776471, 0.427451, 1)
+theme_override_font_sizes/font_size = 26
+text = "KITTYHQ"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Progress" type="Label" parent="."]
+offset_left = 28
+offset_top = 36
+offset_right = 218
+offset_bottom = 65
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 16
+text = "0 / 2 missions complete"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CurrencyPanel" type="Panel" parent="."]
+offset_left = 218
+offset_top = 16
+offset_right = 384
+offset_bottom = 62
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S11")
+
+[node name="CanIcon" type="Node2D" parent="."]
+position = Vector2(240, 39)
+
+[node name="Outline" type="Polygon2D" parent="CanIcon"]
+polygon = PackedVector2Array(-11, -13, 11, -13, 11, 13, -11, 13)
+color = Color(0.666667, 0.725490, 0.721569, 1)
+
+[node name="Label" type="Polygon2D" parent="CanIcon"]
+polygon = PackedVector2Array(-10, -8, 10, -8, 10, 9, -10, 9)
+color = Color(0.831373, 0.541176, 0.380392, 1)
+
+[node name="Lid" type="Line2D" parent="CanIcon"]
+points = PackedVector2Array(-10, -12, 10, -12)
+width = 3
+default_color = Color(1.000000, 0.949020, 0.843137, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Bottom" type="Line2D" parent="CanIcon"]
+points = PackedVector2Array(-10, 12, 10, 12)
+width = 3
+default_color = Color(0.380392, 0.447059, 0.478431, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Logo" type="Polygon2D" parent="CanIcon"]
+polygon = PackedVector2Array(4, 0, 3.9508, 0.62574, 3.8042, 1.2361, 3.564, 1.816, 3.2361, 2.3511, 2.8284, 2.8284, 2.3511, 3.2361, 1.816, 3.564, 1.2361, 3.8042, 0.62574, 3.9508, 2.4493e-16, 4, -0.62574, 3.9508, -1.2361, 3.8042, -1.816, 3.564, -2.3511, 3.2361, -2.8284, 2.8284, -3.2361, 2.3511, -3.564, 1.816, -3.8042, 1.2361, -3.9508, 0.62574, -4, 4.8986e-16, -3.9508, -0.62574, -3.8042, -1.2361, -3.564, -1.816, -3.2361, -2.3511, -2.8284, -2.8284, -2.3511, -3.2361, -1.816, -3.564, -1.2361, -3.8042, -0.62574, -3.9508, -7.3479e-16, -4, 0.62574, -3.9508, 1.2361, -3.8042, 1.816, -3.564, 2.3511, -3.2361, 2.8284, -2.8284, 3.2361, -2.3511, 3.564, -1.816, 3.8042, -1.2361, 3.9508, -0.62574)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Currency" type="Label" parent="."]
+offset_left = 260
+offset_top = 16
+offset_right = 376
+offset_bottom = 62
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 20
+text = "0 cans"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Tension" type="Label" parent="."]
+offset_left = 401
+offset_top = 13
+offset_right = 566
+offset_bottom = 36
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 15
+text = "TENSION  0/2"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Equipped" type="Label" parent="."]
+offset_left = 401
+offset_top = 35
+offset_right = 566
+offset_bottom = 59
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 15
+text = "ORANGE CAT"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Sound" type="Button" parent="."]
+offset_left = 1100
+offset_top = 20
+offset_right = 1255
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "Sound: ON"
+disabled = false
+
+[node name="Normal" type="Node2D" parent="."]
+
+[node name="Level1" type="Button" parent="Normal"]
+offset_left = 570
+offset_top = 20
+offset_right = 700
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S6")
+theme_override_styles/hover = SubResource("S7")
+theme_override_styles/pressed = SubResource("S8")
+theme_override_styles/disabled = SubResource("S9")
+theme_override_styles/focus = SubResource("S10")
+text = "Level 1"
+disabled = false
+
+[node name="Level2" type="Button" parent="Normal"]
+offset_left = 708
+offset_top = 20
+offset_right = 888
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "Level 2 / LOCK"
+disabled = true
+
+[node name="Save" type="Button" parent="Normal"]
+offset_left = 900
+offset_top = 20
+offset_right = 986
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "Save"
+disabled = false
+
+[node name="TitleButton" type="Button" parent="Normal"]
+offset_left = 994
+offset_top = 20
+offset_right = 1090
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "Title"
+disabled = false
+
+[node name="Talk" type="Button" parent="Normal"]
+offset_left = 1050
+offset_top = 640
+offset_right = 1235
+offset_bottom = 688
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S6")
+theme_override_styles/hover = SubResource("S7")
+theme_override_styles/pressed = SubResource("S8")
+theme_override_styles/disabled = SubResource("S9")
+theme_override_styles/focus = SubResource("S10")
+text = "Talk [E]"
+disabled = true
+
+[node name="BottomPanel" type="Panel" parent="Normal"]
+offset_left = 20
+offset_top = 634
+offset_right = 1027
+offset_bottom = 699
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S12")
+
+[node name="Controls" type="Label" parent="Normal"]
+offset_left = 39
+offset_top = 637
+offset_right = 1004
+offset_bottom = 669
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 18
+text = "WASD / Arrows   Move     •     E   Talk to nearby vendor     •     Choose a level above"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="NextMission" type="Label" parent="Normal"]
+offset_left = 39
+offset_top = 666
+offset_right = 1004
+offset_bottom = 694
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.384314, 0.776471, 0.643137, 1)
+theme_override_font_sizes/font_size = 17
+text = "Next mission: Meadow Outpost"
+horizontal_alignment = 0
+vertical_alignment = 1

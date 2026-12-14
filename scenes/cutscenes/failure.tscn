@@ -1,0 +1,486 @@
+[gd_scene format=3 uid="uid://cy0683lesmubm"]
+
+[ext_resource type="PackedScene" path="res://scenes/backgrounds/fortress.tscn" id="E1"]
+[ext_resource type="SpriteFrames" path="res://assets/animations/grey.tres" id="E2"]
+[ext_resource type="SpriteFrames" path="res://assets/animations/orange.tres" id="E3"]
+[ext_resource type="Script" uid="uid://c6nubi873gtm" path="res://scripts/preview_entry.gd" id="Preview"]
+
+[sub_resource type="StyleBoxFlat" id="S1"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.372549, 0.427451, 0.411765, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="S2"]
+bg_color = Color(0.129412, 0.219608, 0.270588, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="S3"]
+bg_color = Color(0.129412, 0.219608, 0.270588, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="S4"]
+bg_color = Color(0.203922, 0.294118, 0.34902, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S6"]
+bg_color = Color(0.172549, 0.25098, 0.298039, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S5"]
+bg_color = Color(0.313725, 0.4, 0.458824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S7"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S8"]
+bg_color = Color(0.203922, 0.294118, 0.34902, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.980392, 0.941176, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S9"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S11"]
+bg_color = Color(0.835294, 0.658824, 0.364706, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S10"]
+bg_color = Color(1, 0.854902, 0.584314, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S12"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="S13"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.980392, 0.941176, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[node name="FailureCutscene" type="Node2D" unique_id=1619547119]
+script = ExtResource("Preview")
+preview_screen = "failure"
+
+[node name="Pages" type="Node2D" parent="." unique_id=326678620]
+
+[node name="Page1" type="Node2D" parent="Pages" unique_id=1027592031]
+
+[node name="Background" parent="Pages/Page1" unique_id=1844037062 instance=ExtResource("E1")]
+
+[node name="Art" type="Node2D" parent="Pages/Page1" unique_id=271643900]
+
+[node name="House" type="Node2D" parent="Pages/Page1/Art" unique_id=1656746400]
+position = Vector2(1154, 489)
+
+[node name="WallOutline" type="Polygon2D" parent="Pages/Page1/Art/House" unique_id=849596576]
+color = Color(0.34902, 0.301961, 0.282353, 1)
+polygon = PackedVector2Array(-103, -84, 103, -84, 103, 68, -103, 68)
+
+[node name="Walls" type="Polygon2D" parent="Pages/Page1/Art/House" unique_id=1959870226]
+color = Color(0.501961, 0.490196, 0.509804, 1)
+polygon = PackedVector2Array(-99, -80, 99, -80, 99, 64, -99, 64)
+
+[node name="RoofOutline" type="Polygon2D" parent="Pages/Page1/Art/House" unique_id=692752548]
+color = Color(0.415686, 0.282353, 0.313725, 1)
+polygon = PackedVector2Array(-127, -77, 0, -164, 127, -77)
+
+[node name="Roof" type="Polygon2D" parent="Pages/Page1/Art/House" unique_id=817474719]
+color = Color(0.701961, 0.419608, 0.34902, 1)
+polygon = PackedVector2Array(-108, -80, 0, -149, 108, -80)
+
+[node name="DoorOutline" type="Polygon2D" parent="Pages/Page1/Art/House" unique_id=984188357]
+color = Color(0.356863, 0.298039, 0.286275, 1)
+polygon = PackedVector2Array(-28, -1, 28, -1, 28, 64, -28, 64)
+
+[node name="Door" type="Polygon2D" parent="Pages/Page1/Art/House" unique_id=2044321087]
+color = Color(0.556863, 0.4, 0.317647, 1)
+polygon = PackedVector2Array(-20, 6, 20, 6, 20, 64, -20, 64)
+
+[node name="LeftWindow" type="Node2D" parent="Pages/Page1/Art/House" unique_id=1152090657]
+position = Vector2(-60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Pages/Page1/Art/House/LeftWindow" unique_id=1890907596]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Pages/Page1/Art/House/LeftWindow" unique_id=1693557203]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Pages/Page1/Art/House/LeftWindow" unique_id=237181916]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RightWindow" type="Node2D" parent="Pages/Page1/Art/House" unique_id=597594545]
+position = Vector2(60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Pages/Page1/Art/House/RightWindow" unique_id=1588270503]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Pages/Page1/Art/House/RightWindow" unique_id=803942068]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Pages/Page1/Art/House/RightWindow" unique_id=1831457776]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="Sign" type="Panel" parent="Pages/Page1/Art/House" unique_id=1803392639]
+offset_left = -100.0
+offset_top = -77.0
+offset_right = 100.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S1")
+metadata/_edit_use_anchors_ = true
+
+[node name="Text" type="Label" parent="Pages/Page1/Art/House/Sign" unique_id=485019017]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSED DEPOT"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="GreyCat" type="AnimatedSprite2D" parent="Pages/Page1/Art" unique_id=1601061574]
+texture_filter = 1
+position = Vector2(876, 494.00003)
+scale = Vector2(1.1257, 1.1257)
+sprite_frames = ExtResource("E2")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="OrangeCat" type="AnimatedSprite2D" parent="Pages/Page1/Art" unique_id=751600304]
+texture_filter = 1
+position = Vector2(472, 509.00003)
+scale = Vector2(0.89372, 0.89372)
+sprite_frames = ExtResource("E3")
+animation = &"idle"
+autoplay = "idle"
+flip_h = true
+
+[node name="StoryPanel" type="Node2D" parent="Pages/Page1" unique_id=1592177041]
+z_index = 3
+
+[node name="Panel" type="Panel" parent="Pages/Page1/StoryPanel" unique_id=1611813280]
+offset_left = 64.0
+offset_top = 65.0
+offset_right = 1216.0
+offset_bottom = 285.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S2")
+
+[node name="Kicker" type="Label" parent="Pages/Page1/StoryPanel" unique_id=887424506]
+offset_left = 94.0
+offset_top = 79.0
+offset_right = 1194.0
+offset_bottom = 118.0
+theme_override_colors/font_color = Color(0.94902, 0.627451, 0.54902, 1)
+theme_override_font_sizes/font_size = 19
+text = "FAILURE EPILOGUE  /  01 OF 02"
+vertical_alignment = 1
+
+[node name="Heading" type="Label" parent="Pages/Page1/StoryPanel" unique_id=1249035291]
+offset_left = 92.0
+offset_top = 113.0
+offset_right = 1192.0
+offset_bottom = 174.0
+theme_override_colors/font_color = Color(0.972549, 0.776471, 0.427451, 1)
+theme_override_font_sizes/font_size = 40
+text = "MISSION FAILED"
+vertical_alignment = 1
+
+[node name="Body" type="Label" parent="Pages/Page1/StoryPanel" unique_id=545707781]
+offset_left = 94.0
+offset_top = 181.0
+offset_right = 1184.0
+offset_bottom = 259.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 25
+text = "The raccoons secure the remaining milk stores.
+Their plan threatens every village still standing."
+vertical_alignment = 1
+
+[node name="PageDots" type="Node2D" parent="Pages/Page1" unique_id=233847801]
+z_index = 3
+position = Vector2(640, 652)
+
+[node name="Dot1" type="Polygon2D" parent="Pages/Page1/PageDots" unique_id=614879108]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(-6, 0, -6.0616, 0.78217, -6.2447, 1.5451, -6.545, 2.27, -6.9549, 2.9389, -7.4645, 3.5355, -8.0611, 4.0451, -8.73, 4.455, -9.4549, 4.7553, -10.218, 4.9384, -11, 5, -11.782, 4.9384, -12.545, 4.7553, -13.27, 4.455, -13.939, 4.0451, -14.536, 3.5355, -15.045, 2.9389, -15.455, 2.27, -15.755, 1.5451, -15.938, 0.78217, -16, 6.1232e-16, -15.938, -0.78217, -15.755, -1.5451, -15.455, -2.27, -15.045, -2.9389, -14.536, -3.5355, -13.939, -4.0451, -13.27, -4.455, -12.545, -4.7553, -11.782, -4.9384, -11, -5, -10.218, -4.9384, -9.4549, -4.7553, -8.73, -4.455, -8.0611, -4.0451, -7.4645, -3.5355, -6.9549, -2.9389, -6.545, -2.27, -6.2447, -1.5451, -6.0616, -0.78217)
+
+[node name="Dot2" type="Polygon2D" parent="Pages/Page1/PageDots" unique_id=1202560574]
+color = Color(0.713725, 0.796078, 0.819608, 1)
+polygon = PackedVector2Array(16, 0, 15.938, 0.78217, 15.755, 1.5451, 15.455, 2.27, 15.045, 2.9389, 14.536, 3.5355, 13.939, 4.0451, 13.27, 4.455, 12.545, 4.7553, 11.782, 4.9384, 11, 5, 10.218, 4.9384, 9.4549, 4.7553, 8.73, 4.455, 8.0611, 4.0451, 7.4645, 3.5355, 6.9549, 2.9389, 6.545, 2.27, 6.2447, 1.5451, 6.0616, 0.78217, 6, 6.1232e-16, 6.0616, -0.78217, 6.2447, -1.5451, 6.545, -2.27, 6.9549, -2.9389, 7.4645, -3.5355, 8.0611, -4.0451, 8.73, -4.455, 9.4549, -4.7553, 10.218, -4.9384, 11, -5, 11.782, -4.9384, 12.545, -4.7553, 13.27, -4.455, 13.939, -4.0451, 14.536, -3.5355, 15.045, -2.9389, 15.455, -2.27, 15.755, -1.5451, 15.938, -0.78217)
+
+[node name="Page2" type="Node2D" parent="Pages" unique_id=1741768343]
+visible = false
+
+[node name="Background" parent="Pages/Page2" unique_id=1520533878 instance=ExtResource("E1")]
+
+[node name="Art" type="Node2D" parent="Pages/Page2" unique_id=1252646692]
+
+[node name="FlyGroup" type="Node2D" parent="Pages/Page2/Art" unique_id=1985484599]
+position = Vector2(230, 345)
+
+[node name="FlyingCat" type="AnimatedSprite2D" parent="Pages/Page2/Art/FlyGroup" unique_id=223166109]
+texture_filter = 1
+scale = Vector2(0.87542, 0.87542)
+sprite_frames = ExtResource("E3")
+animation = &"fly"
+autoplay = "fly"
+
+[node name="Trail0" type="Polygon2D" parent="Pages/Page2/Art/FlyGroup" unique_id=1543768683]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(-124, 10, -124.07, 10.939, -124.29, 11.854, -124.65, 12.724, -125.15, 13.527, -125.76, 14.243, -126.47, 14.854, -127.28, 15.346, -128.15, 15.706, -129.06, 15.926, -130, 16, -130.94, 15.926, -131.85, 15.706, -132.72, 15.346, -133.53, 14.854, -134.24, 14.243, -134.85, 13.527, -135.35, 12.724, -135.71, 11.854, -135.93, 10.939, -136, 10, -135.93, 9.0614, -135.71, 8.1459, -135.35, 7.2761, -134.85, 6.4733, -134.24, 5.7574, -133.53, 5.1459, -132.72, 4.654, -131.85, 4.2937, -130.94, 4.0739, -130, 4, -129.06, 4.0739, -128.15, 4.2937, -127.28, 4.654, -126.47, 5.1459, -125.76, 5.7574, -125.15, 6.4733, -124.65, 7.2761, -124.29, 8.1459, -124.07, 9.0614)
+
+[node name="Trail1" type="Polygon2D" parent="Pages/Page2/Art/FlyGroup" unique_id=837591880]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(-149, 23, -149.06, 23.782, -149.24, 24.545, -149.54, 25.27, -149.95, 25.939, -150.46, 26.536, -151.06, 27.045, -151.73, 27.455, -152.45, 27.755, -153.22, 27.938, -154, 28, -154.78, 27.938, -155.55, 27.755, -156.27, 27.455, -156.94, 27.045, -157.54, 26.536, -158.05, 25.939, -158.46, 25.27, -158.76, 24.545, -158.94, 23.782, -159, 23, -158.94, 22.218, -158.76, 21.455, -158.46, 20.73, -158.05, 20.061, -157.54, 19.464, -156.94, 18.955, -156.27, 18.545, -155.55, 18.245, -154.78, 18.062, -154, 18, -153.22, 18.062, -152.45, 18.245, -151.73, 18.545, -151.06, 18.955, -150.46, 19.464, -149.95, 20.061, -149.54, 20.73, -149.24, 21.455, -149.06, 22.218)
+
+[node name="Trail2" type="Polygon2D" parent="Pages/Page2/Art/FlyGroup" unique_id=343597994]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(-174, 36, -174.05, 36.626, -174.2, 37.236, -174.44, 37.816, -174.76, 38.351, -175.17, 38.828, -175.65, 39.236, -176.18, 39.564, -176.76, 39.804, -177.37, 39.951, -178, 40, -178.63, 39.951, -179.24, 39.804, -179.82, 39.564, -180.35, 39.236, -180.83, 38.828, -181.24, 38.351, -181.56, 37.816, -181.8, 37.236, -181.95, 36.626, -182, 36, -181.95, 35.374, -181.8, 34.764, -181.56, 34.184, -181.24, 33.649, -180.83, 33.172, -180.35, 32.764, -179.82, 32.436, -179.24, 32.196, -178.63, 32.049, -178, 32, -177.37, 32.049, -176.76, 32.196, -176.18, 32.436, -175.65, 32.764, -175.17, 33.172, -174.76, 33.649, -174.44, 34.184, -174.2, 34.764, -174.05, 35.374)
+
+[node name="Trail3" type="Polygon2D" parent="Pages/Page2/Art/FlyGroup" unique_id=19962082]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(-199, 49, -199.04, 49.469, -199.15, 49.927, -199.33, 50.362, -199.57, 50.763, -199.88, 51.121, -200.24, 51.427, -200.64, 51.673, -201.07, 51.853, -201.53, 51.963, -202, 52, -202.47, 51.963, -202.93, 51.853, -203.36, 51.673, -203.76, 51.427, -204.12, 51.121, -204.43, 50.763, -204.67, 50.362, -204.85, 49.927, -204.96, 49.469, -205, 49, -204.96, 48.531, -204.85, 48.073, -204.67, 47.638, -204.43, 47.237, -204.12, 46.879, -203.76, 46.573, -203.36, 46.327, -202.93, 46.147, -202.47, 46.037, -202, 46, -201.53, 46.037, -201.07, 46.147, -200.64, 46.327, -200.24, 46.573, -199.88, 46.879, -199.57, 47.237, -199.33, 47.638, -199.15, 48.073, -199.04, 48.531)
+
+[node name="Trail4" type="Polygon2D" parent="Pages/Page2/Art/FlyGroup" unique_id=1282750503]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(-224, 62, -224.02, 62.313, -224.1, 62.618, -224.22, 62.908, -224.38, 63.176, -224.59, 63.414, -224.82, 63.618, -225.09, 63.782, -225.38, 63.902, -225.69, 63.975, -226, 64, -226.31, 63.975, -226.62, 63.902, -226.91, 63.782, -227.18, 63.618, -227.41, 63.414, -227.62, 63.176, -227.78, 62.908, -227.9, 62.618, -227.98, 62.313, -228, 62, -227.98, 61.687, -227.9, 61.382, -227.78, 61.092, -227.62, 60.824, -227.41, 60.586, -227.18, 60.382, -226.91, 60.218, -226.62, 60.098, -226.31, 60.025, -226, 60, -225.69, 60.025, -225.38, 60.098, -225.09, 60.218, -224.82, 60.382, -224.59, 60.586, -224.38, 60.824, -224.22, 61.092, -224.1, 61.382, -224.02, 61.687)
+
+[node name="GreyCat" type="AnimatedSprite2D" parent="Pages/Page2/Art" unique_id=2126168449]
+texture_filter = 1
+position = Vector2(975, 475)
+scale = Vector2(1.0471, 1.0471)
+sprite_frames = ExtResource("E2")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="StoryPanel" type="Node2D" parent="Pages/Page2" unique_id=1830143135]
+z_index = 3
+
+[node name="Panel" type="Panel" parent="Pages/Page2/StoryPanel" unique_id=1129623611]
+offset_left = 64.0
+offset_top = 65.0
+offset_right = 1216.0
+offset_bottom = 285.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S3")
+
+[node name="Kicker" type="Label" parent="Pages/Page2/StoryPanel" unique_id=66178251]
+offset_left = 94.0
+offset_top = 79.0
+offset_right = 1194.0
+offset_bottom = 118.0
+theme_override_colors/font_color = Color(0.94902, 0.627451, 0.54902, 1)
+theme_override_font_sizes/font_size = 19
+text = "FAILURE EPILOGUE  /  02 OF 02"
+vertical_alignment = 1
+
+[node name="Heading" type="Label" parent="Pages/Page2/StoryPanel" unique_id=1182156675]
+offset_left = 92.0
+offset_top = 113.0
+offset_right = 1192.0
+offset_bottom = 174.0
+theme_override_colors/font_color = Color(0.972549, 0.776471, 0.427451, 1)
+theme_override_font_sizes/font_size = 40
+text = "A SECOND CHANCE"
+vertical_alignment = 1
+
+[node name="Body" type="Label" parent="Pages/Page2/StoryPanel" unique_id=526335987]
+offset_left = 94.0
+offset_top = 181.0
+offset_right = 1184.0
+offset_bottom = 259.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 25
+text = "Captain Paws calls the team back to KittyHQ.
+Regroup, improve your equipment, and try the mission again."
+vertical_alignment = 1
+
+[node name="PageDots" type="Node2D" parent="Pages/Page2" unique_id=1147552521]
+z_index = 3
+position = Vector2(640, 652)
+
+[node name="Dot1" type="Polygon2D" parent="Pages/Page2/PageDots" unique_id=493548076]
+color = Color(0.713725, 0.796078, 0.819608, 1)
+polygon = PackedVector2Array(-6, 0, -6.0616, 0.78217, -6.2447, 1.5451, -6.545, 2.27, -6.9549, 2.9389, -7.4645, 3.5355, -8.0611, 4.0451, -8.73, 4.455, -9.4549, 4.7553, -10.218, 4.9384, -11, 5, -11.782, 4.9384, -12.545, 4.7553, -13.27, 4.455, -13.939, 4.0451, -14.536, 3.5355, -15.045, 2.9389, -15.455, 2.27, -15.755, 1.5451, -15.938, 0.78217, -16, 6.1232e-16, -15.938, -0.78217, -15.755, -1.5451, -15.455, -2.27, -15.045, -2.9389, -14.536, -3.5355, -13.939, -4.0451, -13.27, -4.455, -12.545, -4.7553, -11.782, -4.9384, -11, -5, -10.218, -4.9384, -9.4549, -4.7553, -8.73, -4.455, -8.0611, -4.0451, -7.4645, -3.5355, -6.9549, -2.9389, -6.545, -2.27, -6.2447, -1.5451, -6.0616, -0.78217)
+
+[node name="Dot2" type="Polygon2D" parent="Pages/Page2/PageDots" unique_id=1321045330]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(16, 0, 15.938, 0.78217, 15.755, 1.5451, 15.455, 2.27, 15.045, 2.9389, 14.536, 3.5355, 13.939, 4.0451, 13.27, 4.455, 12.545, 4.7553, 11.782, 4.9384, 11, 5, 10.218, 4.9384, 9.4549, 4.7553, 8.73, 4.455, 8.0611, 4.0451, 7.4645, 3.5355, 6.9549, 2.9389, 6.545, 2.27, 6.2447, 1.5451, 6.0616, 0.78217, 6, 6.1232e-16, 6.0616, -0.78217, 6.2447, -1.5451, 6.545, -2.27, 6.9549, -2.9389, 7.4645, -3.5355, 8.0611, -4.0451, 8.73, -4.455, 9.4549, -4.7553, 10.218, -4.9384, 11, -5, 11.782, -4.9384, 12.545, -4.7553, 13.27, -4.455, 13.939, -4.0451, 14.536, -3.5355, 15.045, -2.9389, 15.455, -2.27, 15.755, -1.5451, 15.938, -0.78217)
+
+[node name="Buttons" type="Node2D" parent="." unique_id=1481484506]
+z_index = 7
+
+[node name="Skip" type="Button" parent="Buttons" unique_id=18270440]
+offset_left = 73.0
+offset_top = 626.0
+offset_right = 263.0
+offset_bottom = 674.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("S4")
+theme_override_styles/pressed = SubResource("S6")
+theme_override_styles/hover = SubResource("S5")
+theme_override_styles/disabled = SubResource("S7")
+theme_override_styles/focus = SubResource("S8")
+text = "Skip cutscene"
+
+[node name="Next" type="Button" parent="Buttons" unique_id=1089684242]
+offset_left = 965.0
+offset_top = 626.0
+offset_right = 1205.0
+offset_bottom = 674.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("S9")
+theme_override_styles/pressed = SubResource("S11")
+theme_override_styles/hover = SubResource("S10")
+theme_override_styles/disabled = SubResource("S12")
+theme_override_styles/focus = SubResource("S13")
+text = "Next  >"
+
+[node name="Sound" type="Button" parent="Buttons" unique_id=618395920]
+offset_left = 1100.0
+offset_top = 20.0
+offset_right = 1255.0
+offset_bottom = 60.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("S4")
+theme_override_styles/pressed = SubResource("S6")
+theme_override_styles/hover = SubResource("S5")
+theme_override_styles/disabled = SubResource("S7")
+theme_override_styles/focus = SubResource("S8")
+text = "Sound: ON"

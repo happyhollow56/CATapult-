@@ -1,0 +1,12 @@
+[gd_resource type="SpriteFrames" load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/cats/grey_idle_0.png" id="idle0"]
+[ext_resource type="Texture2D" path="res://assets/cats/grey_idle_1.png" id="idle1"]
+[ext_resource type="Texture2D" path="res://assets/cats/grey_idle_2.png" id="idle2"]
+[ext_resource type="Texture2D" path="res://assets/cats/grey_fly_0.png" id="fly0"]
+[ext_resource type="Texture2D" path="res://assets/cats/grey_fly_1.png" id="fly1"]
+[ext_resource type="Texture2D" path="res://assets/cats/grey_fly_2.png" id="fly2"]
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("idle0")}, {"duration": 1.0, "texture": ExtResource("idle1")}, {"duration": 1.0, "texture": ExtResource("idle2")}], "loop": true, "name": &"idle", "speed": 3.5},
+{"frames": [{"duration": 1.0, "texture": ExtResource("fly0")}, {"duration": 1.0, "texture": ExtResource("fly1")}, {"duration": 1.0, "texture": ExtResource("fly2")}], "loop": true, "name": &"fly", "speed": 9.0}]

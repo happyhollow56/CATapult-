@@ -1,0 +1,953 @@
+[gd_scene format=3 uid="uid://docxusxcla8ux"]
+
+[ext_resource type="PackedScene" path="res://scenes/backgrounds/meadow.tscn" id="E1"]
+[ext_resource type="SpriteFrames" path="res://assets/animations/orange.tres" id="E2"]
+[ext_resource type="SpriteFrames" path="res://assets/animations/grey.tres" id="E3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hub_hud.tscn" id="HUD"]
+[ext_resource type="Script" uid="uid://c6nubi873gtm" path="res://scripts/preview_entry.gd" id="Preview"]
+
+[sub_resource type="StyleBoxFlat" id="S1"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.372549, 0.427451, 0.411765, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="S2"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="S3"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.133333, 0.203922, 0.258824, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="S4"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.372549, 0.427451, 0.411765, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="S5"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="S6"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.133333, 0.203922, 0.258824, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="S7"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.372549, 0.427451, 0.411765, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="S8"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="S9"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.133333, 0.203922, 0.258824, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="KittyHQ" type="Node2D" unique_id=1484781105]
+script = ExtResource("Preview")
+
+[node name="Background" parent="." unique_id=823171307 instance=ExtResource("E1")]
+
+[node name="Sky" parent="Background" index="0"]
+position = Vector2(0, 3)
+
+[node name="Cloud1" parent="Background/Clouds" index="0"]
+position = Vector2(76, 153)
+
+[node name="Tree3" parent="Background/Trees" index="2"]
+position = Vector2(629, 467)
+
+[node name="Tree5" parent="Background/Trees" index="4"]
+position = Vector2(340, 609)
+
+[node name="Tree7" parent="Background/Trees" index="6"]
+position = Vector2(919, 577)
+
+[node name="SoilMark0" parent="Background/GroundArt" index="4"]
+width = 3.0
+
+[node name="GrassMark0" parent="Background/GroundArt" index="5"]
+width = 2.0
+
+[node name="SoilMark1" parent="Background/GroundArt" index="6"]
+width = 3.0
+
+[node name="GrassMark1" parent="Background/GroundArt" index="7"]
+width = 2.0
+
+[node name="SoilMark2" parent="Background/GroundArt" index="8"]
+width = 3.0
+
+[node name="GrassMark2" parent="Background/GroundArt" index="9"]
+width = 2.0
+
+[node name="SoilMark3" parent="Background/GroundArt" index="10"]
+width = 3.0
+
+[node name="GrassMark3" parent="Background/GroundArt" index="11"]
+width = 2.0
+
+[node name="SoilMark4" parent="Background/GroundArt" index="12"]
+width = 3.0
+
+[node name="GrassMark4" parent="Background/GroundArt" index="13"]
+width = 2.0
+
+[node name="SoilMark5" parent="Background/GroundArt" index="14"]
+width = 3.0
+
+[node name="GrassMark5" parent="Background/GroundArt" index="15"]
+width = 2.0
+
+[node name="SoilMark6" parent="Background/GroundArt" index="16"]
+width = 3.0
+
+[node name="GrassMark6" parent="Background/GroundArt" index="17"]
+width = 2.0
+
+[node name="SoilMark7" parent="Background/GroundArt" index="18"]
+width = 3.0
+
+[node name="GrassMark7" parent="Background/GroundArt" index="19"]
+width = 2.0
+
+[node name="SoilMark8" parent="Background/GroundArt" index="20"]
+width = 3.0
+
+[node name="GrassMark8" parent="Background/GroundArt" index="21"]
+width = 2.0
+
+[node name="SoilMark9" parent="Background/GroundArt" index="22"]
+width = 3.0
+
+[node name="GrassMark9" parent="Background/GroundArt" index="23"]
+width = 2.0
+
+[node name="SoilMark10" parent="Background/GroundArt" index="24"]
+width = 3.0
+
+[node name="GrassMark10" parent="Background/GroundArt" index="25"]
+width = 2.0
+
+[node name="SoilMark11" parent="Background/GroundArt" index="26"]
+width = 3.0
+
+[node name="GrassMark11" parent="Background/GroundArt" index="27"]
+width = 2.0
+
+[node name="SoilMark12" parent="Background/GroundArt" index="28"]
+width = 3.0
+
+[node name="GrassMark12" parent="Background/GroundArt" index="29"]
+width = 2.0
+
+[node name="SoilMark13" parent="Background/GroundArt" index="30"]
+width = 3.0
+
+[node name="GrassMark13" parent="Background/GroundArt" index="31"]
+width = 2.0
+
+[node name="SoilMark14" parent="Background/GroundArt" index="32"]
+width = 3.0
+
+[node name="GrassMark14" parent="Background/GroundArt" index="33"]
+width = 2.0
+
+[node name="SoilMark15" parent="Background/GroundArt" index="34"]
+width = 3.0
+
+[node name="GrassMark15" parent="Background/GroundArt" index="35"]
+width = 2.0
+
+[node name="SoilMark16" parent="Background/GroundArt" index="36"]
+width = 3.0
+
+[node name="GrassMark16" parent="Background/GroundArt" index="37"]
+width = 2.0
+
+[node name="SoilMark17" parent="Background/GroundArt" index="38"]
+width = 3.0
+
+[node name="GrassMark17" parent="Background/GroundArt" index="39"]
+width = 2.0
+
+[node name="SoilMark18" parent="Background/GroundArt" index="40"]
+width = 3.0
+
+[node name="GrassMark18" parent="Background/GroundArt" index="41"]
+width = 2.0
+
+[node name="SoilMark19" parent="Background/GroundArt" index="42"]
+width = 3.0
+
+[node name="GrassMark19" parent="Background/GroundArt" index="43"]
+width = 2.0
+
+[node name="SoilMark20" parent="Background/GroundArt" index="44"]
+width = 3.0
+
+[node name="GrassMark20" parent="Background/GroundArt" index="45"]
+width = 2.0
+
+[node name="SoilMark21" parent="Background/GroundArt" index="46"]
+width = 3.0
+
+[node name="GrassMark21" parent="Background/GroundArt" index="47"]
+width = 2.0
+
+[node name="SoilMark22" parent="Background/GroundArt" index="48"]
+width = 3.0
+
+[node name="GrassMark22" parent="Background/GroundArt" index="49"]
+width = 2.0
+
+[node name="SoilMark23" parent="Background/GroundArt" index="50"]
+width = 3.0
+
+[node name="GrassMark23" parent="Background/GroundArt" index="51"]
+width = 2.0
+
+[node name="SoilMark24" parent="Background/GroundArt" index="52"]
+width = 3.0
+
+[node name="GrassMark24" parent="Background/GroundArt" index="53"]
+width = 2.0
+
+[node name="SoilMark25" parent="Background/GroundArt" index="54"]
+width = 3.0
+
+[node name="GrassMark25" parent="Background/GroundArt" index="55"]
+width = 2.0
+
+[node name="SoilMark26" parent="Background/GroundArt" index="56"]
+width = 3.0
+
+[node name="GrassMark26" parent="Background/GroundArt" index="57"]
+width = 2.0
+
+[node name="SoilMark27" parent="Background/GroundArt" index="58"]
+width = 3.0
+
+[node name="GrassMark27" parent="Background/GroundArt" index="59"]
+width = 2.0
+
+[node name="SoilMark28" parent="Background/GroundArt" index="60"]
+width = 3.0
+
+[node name="GrassMark28" parent="Background/GroundArt" index="61"]
+width = 2.0
+
+[node name="SoilMark29" parent="Background/GroundArt" index="62"]
+width = 3.0
+
+[node name="GrassMark29" parent="Background/GroundArt" index="63"]
+width = 2.0
+
+[node name="SoilMark30" parent="Background/GroundArt" index="64"]
+width = 3.0
+
+[node name="GrassMark30" parent="Background/GroundArt" index="65"]
+width = 2.0
+
+[node name="VillagePath" type="Node2D" parent="." unique_id=761422995]
+z_index = -1
+
+[node name="Grass" type="Polygon2D" parent="VillagePath" unique_id=758358444]
+color = Color(0.678431, 0.74902, 0.529412, 1)
+polygon = PackedVector2Array(0, 522, 1280, 522, 1280, 610, 0, 610)
+
+[node name="Walkway" type="Polygon2D" parent="VillagePath" unique_id=990355465]
+color = Color(0.784314, 0.721569, 0.541176, 1)
+polygon = PackedVector2Array(0, 550, 1280, 550, 1280, 597, 0, 597)
+
+[node name="Flower0" type="Polygon2D" parent="VillagePath" unique_id=1227343933]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(89, 526, 88.951, 526.63, 88.804, 527.24, 88.564, 527.82, 88.236, 528.35, 87.828, 528.83, 87.351, 529.24, 86.816, 529.56, 86.236, 529.8, 85.626, 529.95, 85, 530, 84.374, 529.95, 83.764, 529.8, 83.184, 529.56, 82.649, 529.24, 82.172, 528.83, 81.764, 528.35, 81.436, 527.82, 81.196, 527.24, 81.049, 526.63, 81, 526, 81.049, 525.37, 81.196, 524.76, 81.436, 524.18, 81.764, 523.65, 82.172, 523.17, 82.649, 522.76, 83.184, 522.44, 83.764, 522.2, 84.374, 522.05, 85, 522, 85.626, 522.05, 86.236, 522.2, 86.816, 522.44, 87.351, 522.76, 87.828, 523.17, 88.236, 523.65, 88.564, 524.18, 88.804, 524.76, 88.951, 525.37)
+
+[node name="WhiteFlower0" type="Polygon2D" parent="VillagePath" unique_id=1594945174]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(100, 520, 99.963, 520.47, 99.853, 520.93, 99.673, 521.36, 99.427, 521.76, 99.121, 522.12, 98.763, 522.43, 98.362, 522.67, 97.927, 522.85, 97.469, 522.96, 97, 523, 96.531, 522.96, 96.073, 522.85, 95.638, 522.67, 95.237, 522.43, 94.879, 522.12, 94.573, 521.76, 94.327, 521.36, 94.147, 520.93, 94.037, 520.47, 94, 520, 94.037, 519.53, 94.147, 519.07, 94.327, 518.64, 94.573, 518.24, 94.879, 517.88, 95.237, 517.57, 95.638, 517.33, 96.073, 517.15, 96.531, 517.04, 97, 517, 97.469, 517.04, 97.927, 517.15, 98.362, 517.33, 98.763, 517.57, 99.121, 517.88, 99.427, 518.24, 99.673, 518.64, 99.853, 519.07, 99.963, 519.53)
+
+[node name="Flower1" type="Polygon2D" parent="VillagePath" unique_id=747373752]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(271, 526, 270.95, 526.63, 270.8, 527.24, 270.56, 527.82, 270.24, 528.35, 269.83, 528.83, 269.35, 529.24, 268.82, 529.56, 268.24, 529.8, 267.63, 529.95, 267, 530, 266.37, 529.95, 265.76, 529.8, 265.18, 529.56, 264.65, 529.24, 264.17, 528.83, 263.76, 528.35, 263.44, 527.82, 263.2, 527.24, 263.05, 526.63, 263, 526, 263.05, 525.37, 263.2, 524.76, 263.44, 524.18, 263.76, 523.65, 264.17, 523.17, 264.65, 522.76, 265.18, 522.44, 265.76, 522.2, 266.37, 522.05, 267, 522, 267.63, 522.05, 268.24, 522.2, 268.82, 522.44, 269.35, 522.76, 269.83, 523.17, 270.24, 523.65, 270.56, 524.18, 270.8, 524.76, 270.95, 525.37)
+
+[node name="WhiteFlower1" type="Polygon2D" parent="VillagePath" unique_id=201565531]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(282, 520, 281.96, 520.47, 281.85, 520.93, 281.67, 521.36, 281.43, 521.76, 281.12, 522.12, 280.76, 522.43, 280.36, 522.67, 279.93, 522.85, 279.47, 522.96, 279, 523, 278.53, 522.96, 278.07, 522.85, 277.64, 522.67, 277.24, 522.43, 276.88, 522.12, 276.57, 521.76, 276.33, 521.36, 276.15, 520.93, 276.04, 520.47, 276, 520, 276.04, 519.53, 276.15, 519.07, 276.33, 518.64, 276.57, 518.24, 276.88, 517.88, 277.24, 517.57, 277.64, 517.33, 278.07, 517.15, 278.53, 517.04, 279, 517, 279.47, 517.04, 279.93, 517.15, 280.36, 517.33, 280.76, 517.57, 281.12, 517.88, 281.43, 518.24, 281.67, 518.64, 281.85, 519.07, 281.96, 519.53)
+
+[node name="Flower2" type="Polygon2D" parent="VillagePath" unique_id=395086698]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(453, 526, 452.95, 526.63, 452.8, 527.24, 452.56, 527.82, 452.24, 528.35, 451.83, 528.83, 451.35, 529.24, 450.82, 529.56, 450.24, 529.8, 449.63, 529.95, 449, 530, 448.37, 529.95, 447.76, 529.8, 447.18, 529.56, 446.65, 529.24, 446.17, 528.83, 445.76, 528.35, 445.44, 527.82, 445.2, 527.24, 445.05, 526.63, 445, 526, 445.05, 525.37, 445.2, 524.76, 445.44, 524.18, 445.76, 523.65, 446.17, 523.17, 446.65, 522.76, 447.18, 522.44, 447.76, 522.2, 448.37, 522.05, 449, 522, 449.63, 522.05, 450.24, 522.2, 450.82, 522.44, 451.35, 522.76, 451.83, 523.17, 452.24, 523.65, 452.56, 524.18, 452.8, 524.76, 452.95, 525.37)
+
+[node name="WhiteFlower2" type="Polygon2D" parent="VillagePath" unique_id=1927907508]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(464, 520, 463.96, 520.47, 463.85, 520.93, 463.67, 521.36, 463.43, 521.76, 463.12, 522.12, 462.76, 522.43, 462.36, 522.67, 461.93, 522.85, 461.47, 522.96, 461, 523, 460.53, 522.96, 460.07, 522.85, 459.64, 522.67, 459.24, 522.43, 458.88, 522.12, 458.57, 521.76, 458.33, 521.36, 458.15, 520.93, 458.04, 520.47, 458, 520, 458.04, 519.53, 458.15, 519.07, 458.33, 518.64, 458.57, 518.24, 458.88, 517.88, 459.24, 517.57, 459.64, 517.33, 460.07, 517.15, 460.53, 517.04, 461, 517, 461.47, 517.04, 461.93, 517.15, 462.36, 517.33, 462.76, 517.57, 463.12, 517.88, 463.43, 518.24, 463.67, 518.64, 463.85, 519.07, 463.96, 519.53)
+
+[node name="Flower3" type="Polygon2D" parent="VillagePath" unique_id=1710203643]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(635, 526, 634.95, 526.63, 634.8, 527.24, 634.56, 527.82, 634.24, 528.35, 633.83, 528.83, 633.35, 529.24, 632.82, 529.56, 632.24, 529.8, 631.63, 529.95, 631, 530, 630.37, 529.95, 629.76, 529.8, 629.18, 529.56, 628.65, 529.24, 628.17, 528.83, 627.76, 528.35, 627.44, 527.82, 627.2, 527.24, 627.05, 526.63, 627, 526, 627.05, 525.37, 627.2, 524.76, 627.44, 524.18, 627.76, 523.65, 628.17, 523.17, 628.65, 522.76, 629.18, 522.44, 629.76, 522.2, 630.37, 522.05, 631, 522, 631.63, 522.05, 632.24, 522.2, 632.82, 522.44, 633.35, 522.76, 633.83, 523.17, 634.24, 523.65, 634.56, 524.18, 634.8, 524.76, 634.95, 525.37)
+
+[node name="WhiteFlower3" type="Polygon2D" parent="VillagePath" unique_id=443942433]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(646, 520, 645.96, 520.47, 645.85, 520.93, 645.67, 521.36, 645.43, 521.76, 645.12, 522.12, 644.76, 522.43, 644.36, 522.67, 643.93, 522.85, 643.47, 522.96, 643, 523, 642.53, 522.96, 642.07, 522.85, 641.64, 522.67, 641.24, 522.43, 640.88, 522.12, 640.57, 521.76, 640.33, 521.36, 640.15, 520.93, 640.04, 520.47, 640, 520, 640.04, 519.53, 640.15, 519.07, 640.33, 518.64, 640.57, 518.24, 640.88, 517.88, 641.24, 517.57, 641.64, 517.33, 642.07, 517.15, 642.53, 517.04, 643, 517, 643.47, 517.04, 643.93, 517.15, 644.36, 517.33, 644.76, 517.57, 645.12, 517.88, 645.43, 518.24, 645.67, 518.64, 645.85, 519.07, 645.96, 519.53)
+
+[node name="Flower4" type="Polygon2D" parent="VillagePath" unique_id=1123120516]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(817, 526, 816.95, 526.63, 816.8, 527.24, 816.56, 527.82, 816.24, 528.35, 815.83, 528.83, 815.35, 529.24, 814.82, 529.56, 814.24, 529.8, 813.63, 529.95, 813, 530, 812.37, 529.95, 811.76, 529.8, 811.18, 529.56, 810.65, 529.24, 810.17, 528.83, 809.76, 528.35, 809.44, 527.82, 809.2, 527.24, 809.05, 526.63, 809, 526, 809.05, 525.37, 809.2, 524.76, 809.44, 524.18, 809.76, 523.65, 810.17, 523.17, 810.65, 522.76, 811.18, 522.44, 811.76, 522.2, 812.37, 522.05, 813, 522, 813.63, 522.05, 814.24, 522.2, 814.82, 522.44, 815.35, 522.76, 815.83, 523.17, 816.24, 523.65, 816.56, 524.18, 816.8, 524.76, 816.95, 525.37)
+
+[node name="WhiteFlower4" type="Polygon2D" parent="VillagePath" unique_id=1243730202]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(828, 520, 827.96, 520.47, 827.85, 520.93, 827.67, 521.36, 827.43, 521.76, 827.12, 522.12, 826.76, 522.43, 826.36, 522.67, 825.93, 522.85, 825.47, 522.96, 825, 523, 824.53, 522.96, 824.07, 522.85, 823.64, 522.67, 823.24, 522.43, 822.88, 522.12, 822.57, 521.76, 822.33, 521.36, 822.15, 520.93, 822.04, 520.47, 822, 520, 822.04, 519.53, 822.15, 519.07, 822.33, 518.64, 822.57, 518.24, 822.88, 517.88, 823.24, 517.57, 823.64, 517.33, 824.07, 517.15, 824.53, 517.04, 825, 517, 825.47, 517.04, 825.93, 517.15, 826.36, 517.33, 826.76, 517.57, 827.12, 517.88, 827.43, 518.24, 827.67, 518.64, 827.85, 519.07, 827.96, 519.53)
+
+[node name="Flower5" type="Polygon2D" parent="VillagePath" unique_id=1785800818]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(999, 526, 998.95, 526.63, 998.8, 527.24, 998.56, 527.82, 998.24, 528.35, 997.83, 528.83, 997.35, 529.24, 996.82, 529.56, 996.24, 529.8, 995.63, 529.95, 995, 530, 994.37, 529.95, 993.76, 529.8, 993.18, 529.56, 992.65, 529.24, 992.17, 528.83, 991.76, 528.35, 991.44, 527.82, 991.2, 527.24, 991.05, 526.63, 991, 526, 991.05, 525.37, 991.2, 524.76, 991.44, 524.18, 991.76, 523.65, 992.17, 523.17, 992.65, 522.76, 993.18, 522.44, 993.76, 522.2, 994.37, 522.05, 995, 522, 995.63, 522.05, 996.24, 522.2, 996.82, 522.44, 997.35, 522.76, 997.83, 523.17, 998.24, 523.65, 998.56, 524.18, 998.8, 524.76, 998.95, 525.37)
+
+[node name="WhiteFlower5" type="Polygon2D" parent="VillagePath" unique_id=1308349389]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(1010, 520, 1010, 520.47, 1009.9, 520.93, 1009.7, 521.36, 1009.4, 521.76, 1009.1, 522.12, 1008.8, 522.43, 1008.4, 522.67, 1007.9, 522.85, 1007.5, 522.96, 1007, 523, 1006.5, 522.96, 1006.1, 522.85, 1005.6, 522.67, 1005.2, 522.43, 1004.9, 522.12, 1004.6, 521.76, 1004.3, 521.36, 1004.1, 520.93, 1004, 520.47, 1004, 520, 1004, 519.53, 1004.1, 519.07, 1004.3, 518.64, 1004.6, 518.24, 1004.9, 517.88, 1005.2, 517.57, 1005.6, 517.33, 1006.1, 517.15, 1006.5, 517.04, 1007, 517, 1007.5, 517.04, 1007.9, 517.15, 1008.4, 517.33, 1008.8, 517.57, 1009.1, 517.88, 1009.4, 518.24, 1009.7, 518.64, 1009.9, 519.07, 1010, 519.53)
+
+[node name="Flower6" type="Polygon2D" parent="VillagePath" unique_id=751412559]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(1181, 526, 1181, 526.63, 1180.8, 527.24, 1180.6, 527.82, 1180.2, 528.35, 1179.8, 528.83, 1179.4, 529.24, 1178.8, 529.56, 1178.2, 529.8, 1177.6, 529.95, 1177, 530, 1176.4, 529.95, 1175.8, 529.8, 1175.2, 529.56, 1174.6, 529.24, 1174.2, 528.83, 1173.8, 528.35, 1173.4, 527.82, 1173.2, 527.24, 1173, 526.63, 1173, 526, 1173, 525.37, 1173.2, 524.76, 1173.4, 524.18, 1173.8, 523.65, 1174.2, 523.17, 1174.6, 522.76, 1175.2, 522.44, 1175.8, 522.2, 1176.4, 522.05, 1177, 522, 1177.6, 522.05, 1178.2, 522.2, 1178.8, 522.44, 1179.4, 522.76, 1179.8, 523.17, 1180.2, 523.65, 1180.6, 524.18, 1180.8, 524.76, 1181, 525.37)
+
+[node name="WhiteFlower6" type="Polygon2D" parent="VillagePath" unique_id=1099300315]
+color = Color(1, 0.94902, 0.843137, 1)
+polygon = PackedVector2Array(1192, 520, 1192, 520.47, 1191.9, 520.93, 1191.7, 521.36, 1191.4, 521.76, 1191.1, 522.12, 1190.8, 522.43, 1190.4, 522.67, 1189.9, 522.85, 1189.5, 522.96, 1189, 523, 1188.5, 522.96, 1188.1, 522.85, 1187.6, 522.67, 1187.2, 522.43, 1186.9, 522.12, 1186.6, 521.76, 1186.3, 521.36, 1186.1, 520.93, 1186, 520.47, 1186, 520, 1186, 519.53, 1186.1, 519.07, 1186.3, 518.64, 1186.6, 518.24, 1186.9, 517.88, 1187.2, 517.57, 1187.6, 517.33, 1188.1, 517.15, 1188.5, 517.04, 1189, 517, 1189.5, 517.04, 1189.9, 517.15, 1190.4, 517.33, 1190.8, 517.57, 1191.1, 517.88, 1191.4, 518.24, 1191.7, 518.64, 1191.9, 519.07, 1192, 519.53)
+
+[node name="Vendors" type="Node2D" parent="." unique_id=111181911]
+
+[node name="Workshop" type="Node2D" parent="Vendors" unique_id=173302433]
+position = Vector2(109, 529)
+
+[node name="House" type="Node2D" parent="Vendors/Workshop" unique_id=147731524]
+position = Vector2(0, -71)
+
+[node name="WallOutline" type="Polygon2D" parent="Vendors/Workshop/House" unique_id=2059784941]
+color = Color(0.34902, 0.301961, 0.282353, 1)
+polygon = PackedVector2Array(-103, -84, 103, -84, 103, 68, -103, 68)
+
+[node name="Walls" type="Polygon2D" parent="Vendors/Workshop/House" unique_id=1626348439]
+position = Vector2(-1, 2)
+color = Color(0.772549, 0.6, 0.427451, 1)
+polygon = PackedVector2Array(-99, -80, 99, -80, 99, 64, -99, 64)
+
+[node name="RoofOutline" type="Polygon2D" parent="Vendors/Workshop/House" unique_id=1525967530]
+color = Color(0.415686, 0.282353, 0.313725, 1)
+polygon = PackedVector2Array(-127, -77, 0, -164, 127, -77)
+
+[node name="Roof" type="Polygon2D" parent="Vendors/Workshop/House" unique_id=108439468]
+color = Color(0.701961, 0.419608, 0.34902, 1)
+polygon = PackedVector2Array(-108, -80, 0, -149, 108, -80)
+
+[node name="DoorOutline" type="Polygon2D" parent="Vendors/Workshop/House" unique_id=785641994]
+color = Color(0.356863, 0.298039, 0.286275, 1)
+polygon = PackedVector2Array(-28, -1, 28, -1, 28, 64, -28, 64)
+
+[node name="Door" type="Polygon2D" parent="Vendors/Workshop/House" unique_id=227467]
+color = Color(0.556863, 0.4, 0.317647, 1)
+polygon = PackedVector2Array(-20, 6, 20, 6, 20, 64, -20, 64)
+
+[node name="LeftWindow" type="Node2D" parent="Vendors/Workshop/House" unique_id=572401484]
+position = Vector2(-60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Vendors/Workshop/House/LeftWindow" unique_id=902196198]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Vendors/Workshop/House/LeftWindow" unique_id=72153494]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Vendors/Workshop/House/LeftWindow" unique_id=988213972]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RightWindow" type="Node2D" parent="Vendors/Workshop/House" unique_id=492140368]
+position = Vector2(60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Vendors/Workshop/House/RightWindow" unique_id=389110529]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Vendors/Workshop/House/RightWindow" unique_id=482128697]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Vendors/Workshop/House/RightWindow" unique_id=1093621159]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="Sign" type="Panel" parent="Vendors/Workshop/House" unique_id=45809089]
+offset_left = -100.0
+offset_top = -77.0
+offset_right = 100.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S1")
+metadata/_edit_use_anchors_ = true
+
+[node name="Text" type="Label" parent="Vendors/Workshop/House/Sign" unique_id=41337614]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 14
+text = "TENSION WORKSHOP"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="NPC" type="Node2D" parent="Vendors/Workshop" unique_id=578175978]
+
+[node name="Shadow" type="Polygon2D" parent="Vendors/Workshop/NPC" unique_id=2610571]
+color = Color(0.160784, 0.25098, 0.219608, 0.15)
+polygon = PackedVector2Array(40, 28, 39.508, 34.257, 38.042, 40.361, 35.64, 46.16, 32.361, 51.511, 28.284, 56.284, 23.511, 60.361, 18.16, 63.64, 12.361, 66.042, 6.2574, 67.508, 2.4493e-15, 68, -6.2574, 67.508, -12.361, 66.042, -18.16, 63.64, -23.511, 60.361, -28.284, 56.284, -32.361, 51.511, -35.64, 46.16, -38.042, 40.361, -39.508, 34.257, -40, 28, -39.508, 21.743, -38.042, 15.639, -35.64, 9.8404, -32.361, 4.4886, -28.284, -0.28427, -23.511, -4.3607, -18.16, -7.6403, -12.361, -10.042, -6.2574, -11.508, -7.3479e-15, -12, 6.2574, -11.508, 12.361, -10.042, 18.16, -7.6403, 23.511, -4.3607, 28.284, -0.28427, 32.361, 4.4886, 35.64, 9.8404, 38.042, 15.639, 39.508, 21.743)
+
+[node name="Cat" type="AnimatedSprite2D" parent="Vendors/Workshop/NPC" unique_id=2058385843]
+texture_filter = 1
+scale = Vector2(0.46377, 0.46377)
+sprite_frames = ExtResource("E2")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Nameplate" type="Panel" parent="Vendors/Workshop/NPC" unique_id=1033893133]
+offset_left = -77.0
+offset_top = 44.0
+offset_right = 77.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S2")
+
+[node name="Name" type="Label" parent="Vendors/Workshop/NPC/Nameplate" unique_id=47791172]
+layout_mode = 0
+offset_right = 154.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 17
+text = "Ralph"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TalkPrompt" type="Node2D" parent="Vendors/Workshop/NPC" unique_id=1430034752]
+visible = false
+z_index = 1
+
+[node name="Ring" type="Line2D" parent="Vendors/Workshop/NPC/TalkPrompt" unique_id=256947170]
+points = PackedVector2Array(52, 24, 51.36, 32.135, 49.455, 40.069, 46.332, 47.608, 42.069, 54.565, 36.77, 60.77, 30.565, 66.069, 23.608, 70.332, 16.069, 73.455, 8.1346, 75.36, 3.1841e-15, 76, -8.1346, 75.36, -16.069, 73.455, -23.608, 70.332, -30.565, 66.069, -36.77, 60.77, -42.069, 54.565, -46.332, 47.608, -49.455, 40.069, -51.36, 32.135, -52, 24, -51.36, 15.865, -49.455, 7.9311, -46.332, 0.39249, -42.069, -6.5648, -36.77, -12.77, -30.565, -18.069, -23.608, -22.332, -16.069, -25.455, -8.1346, -27.36, -9.5522e-15, -28, 8.1346, -27.36, 16.069, -25.455, 23.608, -22.332, 30.565, -18.069, 36.77, -12.77, 42.069, -6.5648, 46.332, 0.39249, 49.455, 7.9311, 51.36, 15.865, 52, 24)
+width = 3.0
+default_color = Color(0.972549, 0.776471, 0.427451, 1)
+antialiased = true
+
+[node name="PromptPanel" type="Panel" parent="Vendors/Workshop/NPC/TalkPrompt" unique_id=1032851457]
+offset_left = -42.0
+offset_top = -80.0
+offset_right = 42.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S3")
+
+[node name="PromptText" type="Label" parent="Vendors/Workshop/NPC/TalkPrompt/PromptPanel" unique_id=1762129839]
+layout_mode = 0
+offset_right = 84.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_font_sizes/font_size = 15
+text = "E / Talk"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Garage" type="Node2D" parent="Vendors" unique_id=1240343585]
+position = Vector2(346, 529)
+
+[node name="House" type="Node2D" parent="Vendors/Garage" unique_id=406412269]
+position = Vector2(0, -71)
+
+[node name="WallOutline" type="Polygon2D" parent="Vendors/Garage/House" unique_id=212002359]
+color = Color(0.34902, 0.301961, 0.282353, 1)
+polygon = PackedVector2Array(-103, -84, 103, -84, 103, 68, -103, 68)
+
+[node name="Walls" type="Polygon2D" parent="Vendors/Garage/House" unique_id=2007674201]
+color = Color(0.529412, 0.607843, 0.631373, 1)
+polygon = PackedVector2Array(-99, -80, 99, -80, 99, 64, -99, 64)
+
+[node name="RoofOutline" type="Polygon2D" parent="Vendors/Garage/House" unique_id=1322103975]
+color = Color(0.415686, 0.282353, 0.313725, 1)
+polygon = PackedVector2Array(-127, -77, 0, -164, 127, -77)
+
+[node name="Roof" type="Polygon2D" parent="Vendors/Garage/House" unique_id=615256933]
+color = Color(0.701961, 0.419608, 0.34902, 1)
+polygon = PackedVector2Array(-108, -80, 0, -149, 108, -80)
+
+[node name="DoorOutline" type="Polygon2D" parent="Vendors/Garage/House" unique_id=2051560480]
+color = Color(0.356863, 0.298039, 0.286275, 1)
+polygon = PackedVector2Array(-28, -1, 28, -1, 28, 64, -28, 64)
+
+[node name="Door" type="Polygon2D" parent="Vendors/Garage/House" unique_id=981316682]
+color = Color(0.556863, 0.4, 0.317647, 1)
+polygon = PackedVector2Array(-20, 6, 20, 6, 20, 64, -20, 64)
+
+[node name="LeftWindow" type="Node2D" parent="Vendors/Garage/House" unique_id=1774600806]
+position = Vector2(-60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Vendors/Garage/House/LeftWindow" unique_id=1678987764]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Vendors/Garage/House/LeftWindow" unique_id=650335328]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Vendors/Garage/House/LeftWindow" unique_id=306437634]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RightWindow" type="Node2D" parent="Vendors/Garage/House" unique_id=912364474]
+position = Vector2(60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Vendors/Garage/House/RightWindow" unique_id=519958701]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Vendors/Garage/House/RightWindow" unique_id=986655362]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Vendors/Garage/House/RightWindow" unique_id=1177720346]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="Sign" type="Panel" parent="Vendors/Garage/House" unique_id=349185561]
+offset_left = -100.0
+offset_top = -77.0
+offset_right = 100.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S4")
+metadata/_edit_use_anchors_ = true
+
+[node name="Text" type="Label" parent="Vendors/Garage/House/Sign" unique_id=1640239320]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 14
+text = "FAT CAT GARAGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="NPC" type="Node2D" parent="Vendors/Garage" unique_id=2139100270]
+
+[node name="Shadow" type="Polygon2D" parent="Vendors/Garage/NPC" unique_id=773257780]
+color = Color(0.160784, 0.25098, 0.219608, 0.15)
+polygon = PackedVector2Array(40, 28, 39.508, 34.257, 38.042, 40.361, 35.64, 46.16, 32.361, 51.511, 28.284, 56.284, 23.511, 60.361, 18.16, 63.64, 12.361, 66.042, 6.2574, 67.508, 2.4493e-15, 68, -6.2574, 67.508, -12.361, 66.042, -18.16, 63.64, -23.511, 60.361, -28.284, 56.284, -32.361, 51.511, -35.64, 46.16, -38.042, 40.361, -39.508, 34.257, -40, 28, -39.508, 21.743, -38.042, 15.639, -35.64, 9.8404, -32.361, 4.4886, -28.284, -0.28427, -23.511, -4.3607, -18.16, -7.6403, -12.361, -10.042, -6.2574, -11.508, -7.3479e-15, -12, 6.2574, -11.508, 12.361, -10.042, 18.16, -7.6403, 23.511, -4.3607, 28.284, -0.28427, 32.361, 4.4886, 35.64, 9.8404, 38.042, 15.639, 39.508, 21.743)
+
+[node name="Cat" type="AnimatedSprite2D" parent="Vendors/Garage/NPC" unique_id=404635240]
+texture_filter = 1
+scale = Vector2(0.50262, 0.50262)
+sprite_frames = ExtResource("E3")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Nameplate" type="Panel" parent="Vendors/Garage/NPC" unique_id=715795988]
+offset_left = -77.0
+offset_top = 44.0
+offset_right = 77.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S5")
+metadata/_edit_use_anchors_ = true
+
+[node name="Name" type="Label" parent="Vendors/Garage/NPC/Nameplate" unique_id=1293343993]
+layout_mode = 0
+offset_right = 154.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 17
+text = "Tony"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="TalkPrompt" type="Node2D" parent="Vendors/Garage/NPC" unique_id=1299765412]
+visible = false
+z_index = 1
+
+[node name="Ring" type="Line2D" parent="Vendors/Garage/NPC/TalkPrompt" unique_id=1035003063]
+points = PackedVector2Array(52, 24, 51.36, 32.135, 49.455, 40.069, 46.332, 47.608, 42.069, 54.565, 36.77, 60.77, 30.565, 66.069, 23.608, 70.332, 16.069, 73.455, 8.1346, 75.36, 3.1841e-15, 76, -8.1346, 75.36, -16.069, 73.455, -23.608, 70.332, -30.565, 66.069, -36.77, 60.77, -42.069, 54.565, -46.332, 47.608, -49.455, 40.069, -51.36, 32.135, -52, 24, -51.36, 15.865, -49.455, 7.9311, -46.332, 0.39249, -42.069, -6.5648, -36.77, -12.77, -30.565, -18.069, -23.608, -22.332, -16.069, -25.455, -8.1346, -27.36, -9.5522e-15, -28, 8.1346, -27.36, 16.069, -25.455, 23.608, -22.332, 30.565, -18.069, 36.77, -12.77, 42.069, -6.5648, 46.332, 0.39249, 49.455, 7.9311, 51.36, 15.865, 52, 24)
+width = 3.0
+default_color = Color(0.972549, 0.776471, 0.427451, 1)
+antialiased = true
+
+[node name="PromptPanel" type="Panel" parent="Vendors/Garage/NPC/TalkPrompt" unique_id=1178105819]
+offset_left = -42.0
+offset_top = -80.0
+offset_right = 42.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S6")
+
+[node name="PromptText" type="Label" parent="Vendors/Garage/NPC/TalkPrompt/PromptPanel" unique_id=1689639473]
+layout_mode = 0
+offset_right = 84.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_font_sizes/font_size = 15
+text = "E / Talk"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MissionControl" type="Node2D" parent="Vendors" unique_id=351861094]
+position = Vector2(943, 531)
+
+[node name="House" type="Node2D" parent="Vendors/MissionControl" unique_id=901664503]
+position = Vector2(0, -71)
+
+[node name="WallOutline" type="Polygon2D" parent="Vendors/MissionControl/House" unique_id=1276507992]
+color = Color(0.34902, 0.301961, 0.282353, 1)
+polygon = PackedVector2Array(-103, -84, 103, -84, 103, 68, -103, 68)
+
+[node name="Walls" type="Polygon2D" parent="Vendors/MissionControl/House" unique_id=1761615712]
+color = Color(0.721569, 0.623529, 0.45098, 1)
+polygon = PackedVector2Array(-99, -80, 99, -80, 99, 64, -99, 64)
+
+[node name="RoofOutline" type="Polygon2D" parent="Vendors/MissionControl/House" unique_id=203385580]
+color = Color(0.415686, 0.282353, 0.313725, 1)
+polygon = PackedVector2Array(-127, -77, 0, -164, 127, -77)
+
+[node name="Roof" type="Polygon2D" parent="Vendors/MissionControl/House" unique_id=1897754958]
+color = Color(0.701961, 0.419608, 0.34902, 1)
+polygon = PackedVector2Array(-108, -80, 0, -149, 108, -80)
+
+[node name="DoorOutline" type="Polygon2D" parent="Vendors/MissionControl/House" unique_id=1685109377]
+color = Color(0.356863, 0.298039, 0.286275, 1)
+polygon = PackedVector2Array(-28, -1, 28, -1, 28, 64, -28, 64)
+
+[node name="Door" type="Polygon2D" parent="Vendors/MissionControl/House" unique_id=201422272]
+color = Color(0.556863, 0.4, 0.317647, 1)
+polygon = PackedVector2Array(-20, 6, 20, 6, 20, 64, -20, 64)
+
+[node name="LeftWindow" type="Node2D" parent="Vendors/MissionControl/House" unique_id=1130904672]
+position = Vector2(-60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Vendors/MissionControl/House/LeftWindow" unique_id=632948224]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Vendors/MissionControl/House/LeftWindow" unique_id=59508376]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Vendors/MissionControl/House/LeftWindow" unique_id=726191874]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RightWindow" type="Node2D" parent="Vendors/MissionControl/House" unique_id=292272491]
+position = Vector2(60, -35)
+
+[node name="Frame" type="Polygon2D" parent="Vendors/MissionControl/House/RightWindow" unique_id=23751170]
+color = Color(0.329412, 0.247059, 0.231373, 1)
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, 36, -16, 36)
+
+[node name="Glass" type="Polygon2D" parent="Vendors/MissionControl/House/RightWindow" unique_id=1086988309]
+color = Color(0.976471, 0.862745, 0.568627, 1)
+polygon = PackedVector2Array(-12, 4, 12, 4, 12, 32, -12, 32)
+
+[node name="Divider" type="Line2D" parent="Vendors/MissionControl/House/RightWindow" unique_id=680978762]
+points = PackedVector2Array(0, 4, 0, 32)
+width = 3.0
+default_color = Color(0.427451, 0.32549, 0.270588, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="Sign" type="Panel" parent="Vendors/MissionControl/House" unique_id=229052883]
+offset_left = -100.0
+offset_top = -77.0
+offset_right = 100.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S7")
+
+[node name="Text" type="Label" parent="Vendors/MissionControl/House/Sign" unique_id=659614543]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 14
+text = "MISSION CONTROL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NPC" type="Node2D" parent="Vendors/MissionControl" unique_id=385351368]
+
+[node name="Shadow" type="Polygon2D" parent="Vendors/MissionControl/NPC" unique_id=412600958]
+color = Color(0.160784, 0.25098, 0.219608, 0.15)
+polygon = PackedVector2Array(40, 28, 39.508, 34.257, 38.042, 40.361, 35.64, 46.16, 32.361, 51.511, 28.284, 56.284, 23.511, 60.361, 18.16, 63.64, 12.361, 66.042, 6.2574, 67.508, 2.4493e-15, 68, -6.2574, 67.508, -12.361, 66.042, -18.16, 63.64, -23.511, 60.361, -28.284, 56.284, -32.361, 51.511, -35.64, 46.16, -38.042, 40.361, -39.508, 34.257, -40, 28, -39.508, 21.743, -38.042, 15.639, -35.64, 9.8404, -32.361, 4.4886, -28.284, -0.28427, -23.511, -4.3607, -18.16, -7.6403, -12.361, -10.042, -6.2574, -11.508, -7.3479e-15, -12, 6.2574, -11.508, 12.361, -10.042, 18.16, -7.6403, 23.511, -4.3607, 28.284, -0.28427, 32.361, 4.4886, 35.64, 9.8404, 38.042, 15.639, 39.508, 21.743)
+
+[node name="Cat" type="AnimatedSprite2D" parent="Vendors/MissionControl/NPC" unique_id=572017419]
+texture_filter = 1
+scale = Vector2(0.46377, 0.46377)
+sprite_frames = ExtResource("E2")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Nameplate" type="Panel" parent="Vendors/MissionControl/NPC" unique_id=2011953330]
+offset_left = -77.0
+offset_top = 44.0
+offset_right = 77.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S8")
+
+[node name="Name" type="Label" parent="Vendors/MissionControl/NPC/Nameplate" unique_id=67842799]
+layout_mode = 0
+offset_right = 154.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(1, 0.94902, 0.843137, 1)
+theme_override_font_sizes/font_size = 17
+text = "Pacho"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TalkPrompt" type="Node2D" parent="Vendors/MissionControl/NPC" unique_id=972151525]
+visible = false
+z_index = 1
+
+[node name="Ring" type="Line2D" parent="Vendors/MissionControl/NPC/TalkPrompt" unique_id=1010068790]
+points = PackedVector2Array(52, 24, 51.36, 32.135, 49.455, 40.069, 46.332, 47.608, 42.069, 54.565, 36.77, 60.77, 30.565, 66.069, 23.608, 70.332, 16.069, 73.455, 8.1346, 75.36, 3.1841e-15, 76, -8.1346, 75.36, -16.069, 73.455, -23.608, 70.332, -30.565, 66.069, -36.77, 60.77, -42.069, 54.565, -46.332, 47.608, -49.455, 40.069, -51.36, 32.135, -52, 24, -51.36, 15.865, -49.455, 7.9311, -46.332, 0.39249, -42.069, -6.5648, -36.77, -12.77, -30.565, -18.069, -23.608, -22.332, -16.069, -25.455, -8.1346, -27.36, -9.5522e-15, -28, 8.1346, -27.36, 16.069, -25.455, 23.608, -22.332, 30.565, -18.069, 36.77, -12.77, 42.069, -6.5648, 46.332, 0.39249, 49.455, 7.9311, 51.36, 15.865, 52, 24)
+width = 3.0
+default_color = Color(0.972549, 0.776471, 0.427451, 1)
+antialiased = true
+
+[node name="PromptPanel" type="Panel" parent="Vendors/MissionControl/NPC/TalkPrompt" unique_id=597071422]
+offset_left = -42.0
+offset_top = -80.0
+offset_right = 42.0
+offset_bottom = -46.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S9")
+
+[node name="PromptText" type="Label" parent="Vendors/MissionControl/NPC/TalkPrompt/PromptPanel" unique_id=1905193065]
+layout_mode = 0
+offset_right = 84.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_font_sizes/font_size = 15
+text = "E / Talk"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Player" type="Node2D" parent="." unique_id=844335427]
+z_index = 2
+position = Vector2(635, 566)
+
+[node name="Shadow" type="Polygon2D" parent="Player" unique_id=1578618161]
+color = Color(0.160784, 0.25098, 0.219608, 0.25)
+polygon = PackedVector2Array(27, 20, 26.668, 24.224, 25.679, 28.343, 24.057, 32.258, 21.843, 35.87, 19.092, 39.092, 15.87, 41.843, 12.258, 44.057, 8.3435, 45.679, 4.2237, 46.668, 1.6533e-15, 47, -4.2237, 46.668, -8.3435, 45.679, -12.258, 44.057, -15.87, 41.843, -19.092, 39.092, -21.843, 35.87, -24.057, 32.258, -25.679, 28.343, -26.668, 24.224, -27, 20, -26.668, 15.776, -25.679, 11.657, -24.057, 7.7423, -21.843, 4.1298, -19.092, 0.90812, -15.87, -1.8435, -12.258, -4.0572, -8.3435, -5.6785, -4.2237, -6.6676, -4.9598e-15, -7, 4.2237, -6.6676, 8.3435, -5.6785, 12.258, -4.0572, 15.87, -1.8435, 19.092, 0.90812, 21.843, 4.1298, 24.057, 7.7423, 25.679, 11.657, 26.668, 15.776)
+
+[node name="Cat" type="AnimatedSprite2D" parent="Player" unique_id=1489834980]
+texture_filter = 1
+scale = Vector2(0.40097, 0.40097)
+sprite_frames = ExtResource("E2")
+animation = &"idle"
+autoplay = "idle"
+flip_h = true
+
+[node name="Pointer" type="Polygon2D" parent="Player" unique_id=883510]
+color = Color(0.972549, 0.776471, 0.427451, 1)
+polygon = PackedVector2Array(-7, -48, 7, -48, 0, -37)
+
+[node name="HUD" parent="." unique_id=2101950504 instance=ExtResource("HUD")]
+
+[node name="Title" parent="HUD" index="1"]
+offset_left = 28.0
+offset_top = 7.0
+offset_right = 218.0
+offset_bottom = 39.0
+
+[node name="Progress" parent="HUD" index="2"]
+offset_left = 28.0
+offset_top = 36.0
+offset_right = 218.0
+offset_bottom = 65.0
+
+[node name="CurrencyPanel" parent="HUD" index="3"]
+offset_left = 218.0
+offset_top = 16.0
+offset_right = 384.0
+offset_bottom = 62.0
+
+[node name="Lid" parent="HUD/CanIcon" index="2"]
+width = 3.0
+
+[node name="Bottom" parent="HUD/CanIcon" index="3"]
+width = 3.0
+
+[node name="Currency" parent="HUD" index="5"]
+offset_left = 260.0
+offset_top = 16.0
+offset_right = 376.0
+offset_bottom = 62.0
+
+[node name="Tension" parent="HUD" index="6"]
+offset_left = 401.0
+offset_top = 13.0
+offset_right = 566.0
+offset_bottom = 36.0
+
+[node name="Equipped" parent="HUD" index="7"]
+offset_left = 401.0
+offset_top = 35.0
+offset_right = 566.0
+offset_bottom = 59.0
+
+[node name="Sound" parent="HUD" index="8"]
+offset_left = 1100.0
+offset_top = 20.0
+offset_right = 1255.0
+offset_bottom = 60.0
+
+[node name="Level1" parent="HUD/Normal" index="0"]
+offset_left = 570.0
+offset_top = 20.0
+offset_right = 700.0
+offset_bottom = 60.0
+
+[node name="Level2" parent="HUD/Normal" index="1"]
+offset_left = 708.0
+offset_top = 20.0
+offset_right = 888.0
+offset_bottom = 60.0
+
+[node name="Save" parent="HUD/Normal" index="2"]
+offset_left = 900.0
+offset_top = 20.0
+offset_right = 986.0
+offset_bottom = 60.0
+
+[node name="TitleButton" parent="HUD/Normal" index="3"]
+offset_left = 994.0
+offset_top = 20.0
+offset_right = 1090.0
+offset_bottom = 60.0
+
+[node name="Talk" parent="HUD/Normal" index="4"]
+offset_left = 1050.0
+offset_top = 640.0
+offset_right = 1235.0
+offset_bottom = 688.0
+
+[node name="BottomPanel" parent="HUD/Normal" index="5"]
+offset_left = 20.0
+offset_top = 634.0
+offset_right = 1027.0
+offset_bottom = 699.0
+
+[node name="Controls" parent="HUD/Normal" index="6"]
+offset_left = 39.0
+offset_top = 637.0
+offset_right = 1004.0
+offset_bottom = 669.0
+
+[node name="NextMission" parent="HUD/Normal" index="7"]
+offset_left = 39.0
+offset_top = 666.0
+offset_right = 1004.0
+offset_bottom = 694.0
+
+[editable path="Background"]
+[editable path="HUD"]

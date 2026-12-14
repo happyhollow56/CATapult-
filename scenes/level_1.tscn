@@ -1,0 +1,211 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/preview_entry.gd" id="Preview"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/level_hud.tscn" id="HUD"]
+
+[ext_resource type="PackedScene" path="res://scenes/backgrounds/meadow.tscn" id="E1"]
+
+[ext_resource type="PackedScene" path="res://scenes/props/catapult.tscn" id="E2"]
+
+[ext_resource type="Script" path="res://scripts/piece.gd" id="E3"]
+
+[sub_resource type="RectangleShape2D" id="S1"]
+size = Vector2(1600, 100)
+
+[sub_resource type="PhysicsMaterial" id="S2"]
+friction = 0.8
+bounce = 0.08
+
+[sub_resource type="RectangleShape2D" id="S3"]
+resource_local_to_scene = true
+size = Vector2(28, 104)
+
+[sub_resource type="RectangleShape2D" id="S4"]
+resource_local_to_scene = true
+size = Vector2(28, 104)
+
+[sub_resource type="RectangleShape2D" id="S5"]
+resource_local_to_scene = true
+size = Vector2(164, 22)
+
+[sub_resource type="RectangleShape2D" id="S6"]
+resource_local_to_scene = true
+size = Vector2(44, 44)
+
+[sub_resource type="RectangleShape2D" id="S7"]
+resource_local_to_scene = true
+size = Vector2(90, 36)
+
+[sub_resource type="RectangleShape2D" id="S8"]
+resource_local_to_scene = true
+size = Vector2(44, 44)
+
+[node name="MeadowOutpost" type="Node2D"]
+script = ExtResource("Preview")
+preview_screen = "level_1"
+
+[node name="Background" parent="." instance=ExtResource("E1")]
+
+[node name="Catapult" parent="." instance=ExtResource("E2")]
+position = Vector2(200, 494)
+
+[node name="MilkCrate" type="Node2D" parent="."]
+position = Vector2(1195, 573)
+z_index = -1
+
+[node name="Outline" type="Polygon2D" parent="MilkCrate"]
+polygon = PackedVector2Array(-15.275, -23.5, 15.275, -23.5, 15.275, 23.5, -15.275, 23.5)
+color = Color(0.133333, 0.203922, 0.258824, 1)
+
+[node name="Carton" type="Polygon2D" parent="MilkCrate"]
+polygon = PackedVector2Array(-12.275, -20.5, 12.275, -20.5, 12.275, 20.5, -12.275, 20.5)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Top" type="Polygon2D" parent="MilkCrate"]
+polygon = PackedVector2Array(-15.275, -23.5, 0, -32.9, 15.275, -23.5)
+color = Color(0.713725, 0.796078, 0.819608, 1)
+
+[node name="Stripe" type="Polygon2D" parent="MilkCrate"]
+polygon = PackedVector2Array(-12.275, -3.76, 12.275, -3.76, 12.275, 11.28, -12.275, 11.28)
+color = Color(0.466667, 0.709804, 0.756863, 1)
+
+[node name="Label" type="Label" parent="MilkCrate"]
+offset_left = -15.275
+offset_top = -7.05
+offset_right = 15.275
+offset_bottom = 9.399999999999999
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_font_sizes/font_size = 8
+text = "MILK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(640, 660)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+shape = SubResource("S1")
+
+[node name="Wood1" type="RigidBody2D" parent="."]
+position = Vector2(814, 558)
+z_index = 1
+mass = 0.8
+physics_material_override = SubResource("S2")
+sleeping = true
+linear_damp_mode = 1
+linear_damp = 0.04
+angular_damp = 0.8
+contact_monitor = true
+max_contacts_reported = 8
+continuous_cd = 2
+script = ExtResource("E3")
+kind = "wood"
+dimensions = Vector2(28, 104)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wood1"]
+shape = SubResource("S3")
+
+[node name="Wood2" type="RigidBody2D" parent="."]
+position = Vector2(930, 558)
+z_index = 1
+mass = 0.8
+physics_material_override = SubResource("S2")
+sleeping = true
+linear_damp_mode = 1
+linear_damp = 0.04
+angular_damp = 0.8
+contact_monitor = true
+max_contacts_reported = 8
+continuous_cd = 2
+script = ExtResource("E3")
+kind = "wood"
+dimensions = Vector2(28, 104)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wood2"]
+shape = SubResource("S4")
+
+[node name="Wood3" type="RigidBody2D" parent="."]
+position = Vector2(872, 495)
+z_index = 1
+mass = 1.0
+physics_material_override = SubResource("S2")
+sleeping = true
+linear_damp_mode = 1
+linear_damp = 0.04
+angular_damp = 0.8
+contact_monitor = true
+max_contacts_reported = 8
+continuous_cd = 2
+script = ExtResource("E3")
+kind = "wood"
+dimensions = Vector2(164, 22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wood3"]
+shape = SubResource("S5")
+
+[node name="Raccoon1" type="RigidBody2D" parent="."]
+position = Vector2(872, 462)
+z_index = 1
+mass = 0.75
+physics_material_override = SubResource("S2")
+sleeping = true
+linear_damp_mode = 1
+linear_damp = 0.04
+angular_damp = 0.8
+contact_monitor = true
+max_contacts_reported = 8
+continuous_cd = 2
+script = ExtResource("E3")
+kind = "mob"
+dimensions = Vector2(44, 44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Raccoon1"]
+shape = SubResource("S6")
+
+[node name="Wood4" type="RigidBody2D" parent="."]
+position = Vector2(1035, 592)
+z_index = 1
+mass = 0.85
+physics_material_override = SubResource("S2")
+sleeping = true
+linear_damp_mode = 1
+linear_damp = 0.04
+angular_damp = 0.8
+contact_monitor = true
+max_contacts_reported = 8
+continuous_cd = 2
+script = ExtResource("E3")
+kind = "wood"
+dimensions = Vector2(90, 36)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wood4"]
+shape = SubResource("S7")
+
+[node name="Raccoon2" type="RigidBody2D" parent="."]
+position = Vector2(1035, 552)
+z_index = 1
+mass = 0.75
+physics_material_override = SubResource("S2")
+sleeping = true
+linear_damp_mode = 1
+linear_damp = 0.04
+angular_damp = 0.8
+contact_monitor = true
+max_contacts_reported = 8
+continuous_cd = 2
+script = ExtResource("E3")
+kind = "mob"
+dimensions = Vector2(44, 44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Raccoon2"]
+shape = SubResource("S8")
+
+[node name="HUD" parent="." instance=ExtResource("HUD")]
+
+[editable path="HUD"]
+
+[editable path="Background"]
+
+[editable path="Catapult"]

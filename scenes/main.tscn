@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://nssmyxscx1bq"]
+
+[ext_resource type="Script" uid="uid://lo26qs7opr5m" path="res://scripts/main.gd" id="1"]
+
+[node name="CATapult" type="Node2D" unique_id=436749885]
+script = ExtResource("1")

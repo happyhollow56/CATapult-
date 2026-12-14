@@ -1,0 +1,276 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/preview_entry.gd" id="Preview"]
+
+[ext_resource type="PackedScene" path="res://scenes/backgrounds/meadow.tscn" id="E1"]
+
+[ext_resource type="SpriteFrames" path="res://assets/animations/orange.tres" id="E2"]
+
+[ext_resource type="SpriteFrames" path="res://assets/animations/grey.tres" id="E3"]
+
+[sub_resource type="StyleBoxFlat" id="S1"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_left = 18
+corner_radius_bottom_right = 18
+
+[sub_resource type="StyleBoxFlat" id="S2"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S3"]
+bg_color = Color(0.313725, 0.400000, 0.458824, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S4"]
+bg_color = Color(0.172549, 0.250980, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S5"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S6"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S7"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S8"]
+bg_color = Color(1.000000, 0.854902, 0.584314, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S9"]
+bg_color = Color(0.835294, 0.658824, 0.364706, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S10"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S11"]
+bg_color = Color(0.972549, 0.776471, 0.427451, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[node name="MissionResult" type="Node2D"]
+script = ExtResource("Preview")
+preview_screen = "result"
+
+[node name="Background" parent="." instance=ExtResource("E1")]
+
+[node name="OrangeCat" type="AnimatedSprite2D" parent="."]
+position = Vector2(225, 490)
+texture_filter = 1
+scale = Vector2(1.0628, 1.0628)
+sprite_frames = ExtResource("E2")
+animation = "idle"
+autoplay = "idle"
+flip_h = false
+
+[node name="GreyCat" type="AnimatedSprite2D" parent="."]
+position = Vector2(1055, 490)
+texture_filter = 1
+scale = Vector2(0.99476, 0.99476)
+sprite_frames = ExtResource("E3")
+animation = "idle"
+autoplay = "idle"
+flip_h = true
+
+[node name="ResultPanel" type="Panel" parent="."]
+offset_left = 340
+offset_top = 147
+offset_right = 940
+offset_bottom = 582
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S1")
+
+[node name="Kicker" type="Label" parent="."]
+offset_left = 350
+offset_top = 176
+offset_right = 930
+offset_bottom = 219
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.384314, 0.776471, 0.643137, 1)
+theme_override_font_sizes/font_size = 21
+text = "MISSION 01  /  COMPLETE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Heading" type="Label" parent="."]
+offset_left = 350
+offset_top = 213
+offset_right = 930
+offset_bottom = 281
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.972549, 0.776471, 0.427451, 1)
+theme_override_font_sizes/font_size = 47
+text = "Outpost cleared!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Unlock" type="Label" parent="."]
+offset_left = 350
+offset_top = 283
+offset_right = 930
+offset_bottom = 327
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 24
+text = "Milk Fortress is now unlocked."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Reward" type="Label" parent="."]
+offset_left = 350
+offset_top = 329
+offset_right = 930
+offset_bottom = 381
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.384314, 0.776471, 0.643137, 1)
+theme_override_font_sizes/font_size = 31
+text = "+7 canned food"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hint" type="Label" parent="."]
+offset_left = 350
+offset_top = 389
+offset_right = 930
+offset_bottom = 429
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 20
+text = "Visit the vendors to improve your equipment."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="Node2D" parent="."]
+z_index = 7
+
+[node name="ReturnToHQ" type="Button" parent="Buttons"]
+offset_left = 490
+offset_top = 486
+offset_right = 790
+offset_bottom = 544
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_hover_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_pressed_color = Color(0.133333, 0.203922, 0.258824, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S7")
+theme_override_styles/hover = SubResource("S8")
+theme_override_styles/pressed = SubResource("S9")
+theme_override_styles/disabled = SubResource("S10")
+theme_override_styles/focus = SubResource("S11")
+text = "Return to KittyHQ"
+disabled = false
+
+[node name="Sound" type="Button" parent="Buttons"]
+offset_left = 1100
+offset_top = 20
+offset_right = 1255
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S2")
+theme_override_styles/hover = SubResource("S3")
+theme_override_styles/pressed = SubResource("S4")
+theme_override_styles/disabled = SubResource("S5")
+theme_override_styles/focus = SubResource("S6")
+text = "Sound: ON"
+disabled = false
+
+[editable path="Background"]

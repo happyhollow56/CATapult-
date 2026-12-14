@@ -1,0 +1,351 @@
+[gd_scene load_steps=8 format=3]
+
+[sub_resource type="StyleBoxFlat" id="S1"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S2"]
+bg_color = Color(0.313725, 0.400000, 0.458824, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S3"]
+bg_color = Color(0.172549, 0.250980, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S4"]
+bg_color = Color(0.207843, 0.262745, 0.298039, 1)
+border_color = Color(0.094118, 0.176471, 0.227451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S5"]
+bg_color = Color(0.203922, 0.294118, 0.349020, 0)
+border_color = Color(1.000000, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="S6"]
+bg_color = Color(0.129412, 0.219608, 0.270588, 1)
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+
+[sub_resource type="StyleBoxFlat" id="S7"]
+bg_color = Color(0.133333, 0.203922, 0.258824, 1)
+border_color = Color(0.321569, 0.439216, 0.478431, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+
+[node name="HUD" type="Node2D"]
+z_index = 7
+
+[node name="TopBar" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, 0, 1280, 0, 1280, 88, 0, 88)
+color = Color(0.133333, 0.203922, 0.258824, 1)
+
+[node name="Subtitle" type="Label" parent="."]
+offset_left = 24
+offset_top = 6
+offset_right = 384
+offset_bottom = 38
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.384314, 0.776471, 0.643137, 1)
+theme_override_font_sizes/font_size = 15
+text = "02 / THE STONE STRONGHOLD"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Mission" type="Label" parent="."]
+offset_left = 24
+offset_top = 35
+offset_right = 389
+offset_bottom = 77
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 30
+text = "Milk Fortress"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="AttemptsLabel" type="Label" parent="."]
+offset_left = 390
+offset_top = 7
+offset_right = 555
+offset_bottom = 33
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 15
+text = "ATTEMPTS"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="AttemptDots" type="Node2D" parent="."]
+position = Vector2(401, 57)
+
+[node name="Dot1" type="Polygon2D" parent="AttemptDots"]
+polygon = PackedVector2Array(10, 0, 9.8769, 1.5643, 9.5106, 3.0902, 8.9101, 4.5399, 8.0902, 5.8779, 7.0711, 7.0711, 5.8779, 8.0902, 4.5399, 8.9101, 3.0902, 9.5106, 1.5643, 9.8769, 6.1232e-16, 10, -1.5643, 9.8769, -3.0902, 9.5106, -4.5399, 8.9101, -5.8779, 8.0902, -7.0711, 7.0711, -8.0902, 5.8779, -8.9101, 4.5399, -9.5106, 3.0902, -9.8769, 1.5643, -10, 1.2246e-15, -9.8769, -1.5643, -9.5106, -3.0902, -8.9101, -4.5399, -8.0902, -5.8779, -7.0711, -7.0711, -5.8779, -8.0902, -4.5399, -8.9101, -3.0902, -9.5106, -1.5643, -9.8769, -1.837e-15, -10, 1.5643, -9.8769, 3.0902, -9.5106, 4.5399, -8.9101, 5.8779, -8.0902, 7.0711, -7.0711, 8.0902, -5.8779, 8.9101, -4.5399, 9.5106, -3.0902, 9.8769, -1.5643)
+color = Color(0.972549, 0.776471, 0.427451, 1)
+
+[node name="Dot2" type="Polygon2D" parent="AttemptDots"]
+polygon = PackedVector2Array(37, 0, 36.877, 1.5643, 36.511, 3.0902, 35.91, 4.5399, 35.09, 5.8779, 34.071, 7.0711, 32.878, 8.0902, 31.54, 8.9101, 30.09, 9.5106, 28.564, 9.8769, 27, 10, 25.436, 9.8769, 23.91, 9.5106, 22.46, 8.9101, 21.122, 8.0902, 19.929, 7.0711, 18.91, 5.8779, 18.09, 4.5399, 17.489, 3.0902, 17.123, 1.5643, 17, 1.2246e-15, 17.123, -1.5643, 17.489, -3.0902, 18.09, -4.5399, 18.91, -5.8779, 19.929, -7.0711, 21.122, -8.0902, 22.46, -8.9101, 23.91, -9.5106, 25.436, -9.8769, 27, -10, 28.564, -9.8769, 30.09, -9.5106, 31.54, -8.9101, 32.878, -8.0902, 34.071, -7.0711, 35.09, -5.8779, 35.91, -4.5399, 36.511, -3.0902, 36.877, -1.5643)
+color = Color(0.972549, 0.776471, 0.427451, 1)
+
+[node name="Dot3" type="Polygon2D" parent="AttemptDots"]
+polygon = PackedVector2Array(64, 0, 63.877, 1.5643, 63.511, 3.0902, 62.91, 4.5399, 62.09, 5.8779, 61.071, 7.0711, 59.878, 8.0902, 58.54, 8.9101, 57.09, 9.5106, 55.564, 9.8769, 54, 10, 52.436, 9.8769, 50.91, 9.5106, 49.46, 8.9101, 48.122, 8.0902, 46.929, 7.0711, 45.91, 5.8779, 45.09, 4.5399, 44.489, 3.0902, 44.123, 1.5643, 44, 1.2246e-15, 44.123, -1.5643, 44.489, -3.0902, 45.09, -4.5399, 45.91, -5.8779, 46.929, -7.0711, 48.122, -8.0902, 49.46, -8.9101, 50.91, -9.5106, 52.436, -9.8769, 54, -10, 55.564, -9.8769, 57.09, -9.5106, 58.54, -8.9101, 59.878, -8.0902, 61.071, -7.0711, 62.09, -5.8779, 62.91, -4.5399, 63.511, -3.0902, 63.877, -1.5643)
+color = Color(0.972549, 0.776471, 0.427451, 1)
+
+[node name="Dot4" type="Polygon2D" parent="AttemptDots"]
+polygon = PackedVector2Array(91, 0, 90.877, 1.5643, 90.511, 3.0902, 89.91, 4.5399, 89.09, 5.8779, 88.071, 7.0711, 86.878, 8.0902, 85.54, 8.9101, 84.09, 9.5106, 82.564, 9.8769, 81, 10, 79.436, 9.8769, 77.91, 9.5106, 76.46, 8.9101, 75.122, 8.0902, 73.929, 7.0711, 72.91, 5.8779, 72.09, 4.5399, 71.489, 3.0902, 71.123, 1.5643, 71, 1.2246e-15, 71.123, -1.5643, 71.489, -3.0902, 72.09, -4.5399, 72.91, -5.8779, 73.929, -7.0711, 75.122, -8.0902, 76.46, -8.9101, 77.91, -9.5106, 79.436, -9.8769, 81, -10, 82.564, -9.8769, 84.09, -9.5106, 85.54, -8.9101, 86.878, -8.0902, 88.071, -7.0711, 89.09, -5.8779, 89.91, -4.5399, 90.511, -3.0902, 90.877, -1.5643)
+color = Color(0.972549, 0.776471, 0.427451, 1)
+
+[node name="Dot5" type="Polygon2D" parent="AttemptDots"]
+polygon = PackedVector2Array(118, 0, 117.88, 1.5643, 117.51, 3.0902, 116.91, 4.5399, 116.09, 5.8779, 115.07, 7.0711, 113.88, 8.0902, 112.54, 8.9101, 111.09, 9.5106, 109.56, 9.8769, 108, 10, 106.44, 9.8769, 104.91, 9.5106, 103.46, 8.9101, 102.12, 8.0902, 100.93, 7.0711, 99.91, 5.8779, 99.09, 4.5399, 98.489, 3.0902, 98.123, 1.5643, 98, 1.2246e-15, 98.123, -1.5643, 98.489, -3.0902, 99.09, -4.5399, 99.91, -5.8779, 100.93, -7.0711, 102.12, -8.0902, 103.46, -8.9101, 104.91, -9.5106, 106.44, -9.8769, 108, -10, 109.56, -9.8769, 111.09, -9.5106, 112.54, -8.9101, 113.88, -8.0902, 115.07, -7.0711, 116.09, -5.8779, 116.91, -4.5399, 117.51, -3.0902, 117.88, -1.5643)
+color = Color(0.972549, 0.776471, 0.427451, 1)
+
+[node name="EnemiesLabel" type="Label" parent="."]
+offset_left = 565
+offset_top = 7
+offset_right = 715
+offset_bottom = 33
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 15
+text = "RACCOONS"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="EnemyCount" type="Label" parent="."]
+offset_left = 565
+offset_top = 31
+offset_right = 715
+offset_bottom = 73
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 28
+text = "3 / 3"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CanIcon" type="Node2D" parent="."]
+position = Vector2(727, 49)
+
+[node name="Outline" type="Polygon2D" parent="CanIcon"]
+polygon = PackedVector2Array(-11, -13, 11, -13, 11, 13, -11, 13)
+color = Color(0.666667, 0.725490, 0.721569, 1)
+
+[node name="Label" type="Polygon2D" parent="CanIcon"]
+polygon = PackedVector2Array(-10, -8, 10, -8, 10, 9, -10, 9)
+color = Color(0.831373, 0.541176, 0.380392, 1)
+
+[node name="Lid" type="Line2D" parent="CanIcon"]
+points = PackedVector2Array(-10, -12, 10, -12)
+width = 3
+default_color = Color(1.000000, 0.949020, 0.843137, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Bottom" type="Line2D" parent="CanIcon"]
+points = PackedVector2Array(-10, 12, 10, 12)
+width = 3
+default_color = Color(0.380392, 0.447059, 0.478431, 1)
+antialiased = true
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Logo" type="Polygon2D" parent="CanIcon"]
+polygon = PackedVector2Array(4, 0, 3.9508, 0.62574, 3.8042, 1.2361, 3.564, 1.816, 3.2361, 2.3511, 2.8284, 2.8284, 2.3511, 3.2361, 1.816, 3.564, 1.2361, 3.8042, 0.62574, 3.9508, 2.4493e-16, 4, -0.62574, 3.9508, -1.2361, 3.8042, -1.816, 3.564, -2.3511, 3.2361, -2.8284, 2.8284, -3.2361, 2.3511, -3.564, 1.816, -3.8042, 1.2361, -3.9508, 0.62574, -4, 4.8986e-16, -3.9508, -0.62574, -3.8042, -1.2361, -3.564, -1.816, -3.2361, -2.3511, -2.8284, -2.8284, -2.3511, -3.2361, -1.816, -3.564, -1.2361, -3.8042, -0.62574, -3.9508, -7.3479e-16, -4, 0.62574, -3.9508, 1.2361, -3.8042, 1.816, -3.564, 2.3511, -3.2361, 2.8284, -2.8284, 3.2361, -2.3511, 3.564, -1.816, 3.8042, -1.2361, 3.9508, -0.62574)
+color = Color(1.000000, 0.949020, 0.843137, 1)
+
+[node name="Currency" type="Label" parent="."]
+offset_left = 750
+offset_top = 22
+offset_right = 890
+offset_bottom = 75
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 20
+text = "0 cans"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Restart" type="Button" parent="."]
+offset_left = 895
+offset_top = 20
+offset_right = 988
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "Restart"
+disabled = false
+
+[node name="HQ" type="Button" parent="."]
+offset_left = 996
+offset_top = 20
+offset_right = 1088
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "HQ"
+disabled = false
+
+[node name="Sound" type="Button" parent="."]
+offset_left = 1100
+offset_top = 20
+offset_right = 1255
+offset_bottom = 60
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_hover_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_pressed_color = Color(1.000000, 0.980392, 0.941176, 1)
+theme_override_colors/font_disabled_color = Color(0.568627, 0.639216, 0.662745, 1)
+theme_override_styles/normal = SubResource("S1")
+theme_override_styles/hover = SubResource("S2")
+theme_override_styles/pressed = SubResource("S3")
+theme_override_styles/disabled = SubResource("S4")
+theme_override_styles/focus = SubResource("S5")
+text = "Sound: ON"
+disabled = false
+
+[node name="BriefPanel" type="Panel" parent="."]
+offset_left = 23
+offset_top = 99
+offset_right = 1257
+offset_bottom = 138
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S6")
+
+[node name="Brief" type="Label" parent="."]
+offset_left = 40
+offset_top = 99
+offset_right = 1240
+offset_bottom = 138
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 19
+text = "Arc over the stone barricade. Collapse the two separated towers."
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="BottomPanel" type="Panel" parent="."]
+offset_left = 20
+offset_top = 637
+offset_right = 1260
+offset_bottom = 700
+mouse_filter = 2
+theme_override_styles/panel = SubResource("S7")
+
+[node name="Status" type="Label" parent="."]
+offset_left = 40
+offset_top = 639
+offset_right = 960
+offset_bottom = 672
+mouse_filter = 2
+theme_override_colors/font_color = Color(1.000000, 0.949020, 0.843137, 1)
+theme_override_font_sizes/font_size = 19
+text = "Pull backward and down, then release. Dots show the predicted arc."
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="Stats" type="Label" parent="."]
+offset_left = 40
+offset_top = 669
+offset_right = 960
+offset_bottom = 695
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 16
+text = "Mass 1.3  •  Tension 0/2  •  0 shots used"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="PowerBackground" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(965, 657, 1231, 657, 1231, 674, 965, 674)
+color = Color(0.321569, 0.388235, 0.427451, 1)
+
+[node name="PowerFill" type="Node2D" parent="."]
+position = Vector2(965, 657)
+scale = Vector2(1e-05, 1)
+
+[node name="Bar" type="Polygon2D" parent="PowerFill"]
+polygon = PackedVector2Array(0, 0, 266, 0, 266, 17, 0, 17)
+color = Color(0.972549, 0.776471, 0.427451, 1)
+
+[node name="PowerLabel" type="Label" parent="."]
+offset_left = 965
+offset_top = 676
+offset_right = 1231
+offset_bottom = 698
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.713725, 0.796078, 0.819608, 1)
+theme_override_font_sizes/font_size = 14
+text = "LAUNCH POWER"
+horizontal_alignment = 0
+vertical_alignment = 1
