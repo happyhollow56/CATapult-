@@ -169,6 +169,7 @@ preview_screen = "success"
 [node name="Pages" type="Node2D" parent="." unique_id=1629574939]
 
 [node name="Page1" type="Node2D" parent="Pages" unique_id=1419255330]
+visible = false
 
 [node name="Background" parent="Pages/Page1" unique_id=991729216 instance=ExtResource("E1")]
 
@@ -267,14 +268,13 @@ color = Color(0.713725, 0.796078, 0.819608, 1)
 polygon = PackedVector2Array(16, 0, 15.938, 0.78217, 15.755, 1.5451, 15.455, 2.27, 15.045, 2.9389, 14.536, 3.5355, 13.939, 4.0451, 13.27, 4.455, 12.545, 4.7553, 11.782, 4.9384, 11, 5, 10.218, 4.9384, 9.4549, 4.7553, 8.73, 4.455, 8.0611, 4.0451, 7.4645, 3.5355, 6.9549, 2.9389, 6.545, 2.27, 6.2447, 1.5451, 6.0616, 0.78217, 6, 6.1232e-16, 6.0616, -0.78217, 6.2447, -1.5451, 6.545, -2.27, 6.9549, -2.9389, 7.4645, -3.5355, 8.0611, -4.0451, 8.73, -4.455, 9.4549, -4.7553, 10.218, -4.9384, 11, -5, 11.782, -4.9384, 12.545, -4.7553, 13.27, -4.455, 13.939, -4.0451, 14.536, -3.5355, 15.045, -2.9389, 15.455, -2.27, 15.755, -1.5451, 15.938, -0.78217)
 
 [node name="Page2" type="Node2D" parent="Pages" unique_id=1235966841]
-visible = false
 
 [node name="Background" parent="Pages/Page2" unique_id=774384763 instance=ExtResource("E4")]
 
 [node name="Art" type="Node2D" parent="Pages/Page2" unique_id=1101935895]
 
 [node name="House" type="Node2D" parent="Pages/Page2/Art" unique_id=581233590]
-position = Vector2(670, 430)
+position = Vector2(1131, 484)
 
 [node name="WallOutline" type="Polygon2D" parent="Pages/Page2/Art/House" unique_id=554739329]
 color = Color(0.34902, 0.301961, 0.282353, 1)
@@ -345,6 +345,7 @@ offset_right = 100.0
 offset_bottom = -46.0
 mouse_filter = 2
 theme_override_styles/panel = SubResource("S2")
+metadata/_edit_use_anchors_ = true
 
 [node name="Text" type="Label" parent="Pages/Page2/Art/House/Sign" unique_id=224464251]
 layout_mode = 0
@@ -355,6 +356,7 @@ theme_override_font_sizes/font_size = 14
 text = "KITTYHQ"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="Confetti" type="Node2D" parent="Pages/Page2/Art" unique_id=105721111]
 
@@ -408,7 +410,7 @@ color = Color(0.94902, 0.627451, 0.54902, 1)
 polygon = PackedVector2Array(0, 0, 6, 0, 6, 10, 0, 10)
 
 [node name="Piece7" type="Node2D" parent="Pages/Page2/Art/Confetti" unique_id=1855315954]
-position = Vector2(601, 391)
+position = Vector2(1062, 445)
 
 [node name="Paper" type="Polygon2D" parent="Pages/Page2/Art/Confetti/Piece7" unique_id=2029945068]
 color = Color(1, 0.94902, 0.843137, 1)
@@ -531,7 +533,7 @@ flip_h = true
 
 [node name="MilkCrate" type="Node2D" parent="Pages/Page2/Art" unique_id=806267406]
 z_index = -1
-position = Vector2(660, 514)
+position = Vector2(996, 530)
 
 [node name="Outline" type="Polygon2D" parent="Pages/Page2/Art/MilkCrate" unique_id=1257708192]
 color = Color(0.133333, 0.203922, 0.258824, 1)
@@ -542,6 +544,7 @@ color = Color(1, 0.94902, 0.843137, 1)
 polygon = PackedVector2Array(-13.25, -22, 13.25, -22, 13.25, 22, -13.25, 22)
 
 [node name="Top" type="Polygon2D" parent="Pages/Page2/Art/MilkCrate" unique_id=246975193]
+position = Vector2(461, 54)
 color = Color(0.713725, 0.796078, 0.819608, 1)
 polygon = PackedVector2Array(-16.25, -25, 0, -35, 16.25, -25)
 
@@ -559,6 +562,7 @@ theme_override_font_sizes/font_size = 9
 text = "MILK"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="StoryPanel" type="Node2D" parent="Pages/Page2" unique_id=1086908574]
 z_index = 3

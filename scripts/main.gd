@@ -873,4 +873,4 @@ func _draw_shop(c: CanvasItem) -> void:
 			_text(c,Vector2(193,465),"Unlocked: %s  •  Equipped: %s" % ["Yes" if heavy_unlocked else "No","Grey" if heavy_equipped else "Orange"],18,MUTED)
 		2:
 			_lines(c,Vector2(193,320),"The raccoons have taken our milk!\nClear Meadow Outpost to open Milk Fortress.\nIf a mission fails, return here and try again.",22,CREAM,36)
-			_text(c,Vector2(193,465),"Tip: aim high, and use the tower's own weight.",18,MUTED)
+			_text(c,Vector2(193,465),"Tip: aim LOW!! The power from the catapult is very strong.",18,MUTED)
